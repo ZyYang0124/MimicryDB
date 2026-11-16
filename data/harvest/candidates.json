@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-09T11:02:28.670Z",
+  "generated": "2026-11-16T10:46:02.874Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -7211,6 +7211,10 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "normalized_title",
+          "confidence": 0.9
         }
       ]
     },
@@ -7744,6 +7748,726 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-11-09T11:02:28.478Z",
       "first_run": "RUN:202611091102:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.biomaterials.2026.124764": {
+      "doi": "10.1016/j.biomaterials.2026.124764",
+      "normalized_doi": "10.1016/j.biomaterials.2026.124764",
+      "normalized_title": "fgf2 engineered extracellular vesicles loaded in an ecm mimetic hydrogel promote wound healing and attenuate scar formation via immunomodulation and enhanced neurovascular responses",
+      "title": "FGF2-engineered extracellular vesicles loaded in an ECM-mimetic hydrogel promote wound healing and attenuate scar formation via immunomodulation and enhanced neurovascular responses",
+      "abstract": null,
+      "authors": "Juanli Dang; Ru Xu; Zhen Liang; Haijie Li; Taishan Liu; Senyanyao Dai; Shuang You; Jiaman Zhang; Jing Zhao; Baoqiang Song; Yu Mi",
+      "journal": "Biomaterials",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.biomaterials.2026.124764",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:01.250Z",
+      "first_run": "RUN:202611161045:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.ejphar.2026.179498": {
+      "doi": "10.1016/j.ejphar.2026.179498",
+      "normalized_doi": "10.1016/j.ejphar.2026.179498",
+      "normalized_title": "euk 134 a superoxide dismutase and catalase mimetic inhibits inflammatory cytokines reduces myocyte necroptosis and improves left ventricular remodeling and function in heart failure after myocardial infarction in mice",
+      "title": "EUK-134, a superoxide dismutase and catalase mimetic, inhibits inflammatory cytokines, reduces myocyte necroptosis and improves left ventricular remodeling and function in heart failure after myocardial infarction in mice",
+      "abstract": null,
+      "authors": "Bin Yang; Hui-Ping Zhao; Run-Nan Tantai; Chen-Mo-Zhen Li; Chang-Liang Dai; Li-Guo Yang; Xiao-Juan Zhang; Lu Li; Ai-Ling Wang; Bao Li; Fu-Zhong Qin; Jia-Pu Wang",
+      "journal": "European Journal of Pharmacology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ejphar.2026.179498",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:01.254Z",
+      "first_run": "RUN:202611161045:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.nanoen.2026.112605": {
+      "doi": "10.1016/j.nanoen.2026.112605",
+      "normalized_doi": "10.1016/j.nanoen.2026.112605",
+      "normalized_title": "a leaf mimetic triboelectric piezoelectric photovoltaic platform for weather adaptive multimodal energy harvesting",
+      "title": "A leaf-mimetic triboelectric-piezoelectric-photovoltaic platform for weather-adaptive multimodal energy harvesting",
+      "abstract": null,
+      "authors": "Zhengnan Sun; Aiwu Zhou; Hanyu Yang; Haoyi Sun; Zhiming Wang; Xiaosheng Zhang; Yi Zhang",
+      "journal": "Nano Energy",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.nanoen.2026.112605",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:01.257Z",
+      "first_run": "RUN:202611161045:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1186/s13148-026-02269-9": {
+      "doi": "10.1186/s13148-026-02269-9",
+      "normalized_doi": "10.1186/s13148-026-02269-9",
+      "normalized_title": "progressive epigenomic remodeling in 3d lung cancer models reveals new therapeutic vulnerabilities",
+      "title": "Progressive epigenomic remodeling in 3D lung cancer models reveals new therapeutic vulnerabilities",
+      "abstract": "Abstract Background Survival rates for non-small cell lung cancer (NSCLC) are low, due to the challenge in replicating it in preclinical models, limiting the discovery of effective treatments. Most preclinical models rely​ on two-dimensional (2D) cancer cell cultures, which retain several genomic and functional tumor features. However, these systems lack the spatial organization and microenvironmental gradients characteristic of three-dimensional (3D) tumor architecture, which influence cell behavior and gene regulation. 3D cell culture models, such as spheroids, can improve the therapeutic predictiveness of preclinical models. Yet, the transcriptomic and epigenomic changes underlying the transition from 2D to 3D culture that faithfully replicate NSCLC remain unknown. Methods We optimized a protocol enabling long-term (> 24 days) 3D spheroid culture of NSCLC cell lines. We investigated transcriptomic and epigenomic profiles over time using bulk RNA-seq, ChIP-seq and WGBS. Single-cell RNA-seq was performed to compare the changes in 2D and 3D cultures to NSCLC patient samples. We performed drug screens to compare the therapeutic vulnerabilities of 3D spheroids with 2D cultures and analyzed their plasticity upon returning to 2D culture, at the single-cell transcriptomic and pharmacological levels. Results NSCLC cells within spheroids revealed significant progressive epigenomic and transcriptomic remodeling over time. While DNA methylation remained stable, we observed dynamic changes in the methylation and acetylation of histones H3 and H4 that recapitulated those observed in NSCLC. Accordingly, single-cell transcriptomic profiles after 24 days of 3D culture were significantly more correlated with those of NSCLC patient tumors. Long-term spheroid culture increased the stringency of drug screening, inducing resistance to compounds that showed promise in many preclinical studies but failed in clinical trials (e.g., histone deacetylase (HDAC) inhibitors). We demonstrated novel pharmacological vulnerabilities and synergistic interactions (e.g., between protein arginine methyltransferase and HDAC inhibitors). Strikingly, reverting long-term 3D spheroids to 2D culture reversed transcriptomic, epigenetic, and pharmacological signatures within 7 days, demonstrating how cell culture conditions can impact preclinical outcomes. Conclusions Our findings highlight the value of long-term 3D culture, as compared to short-term spheroids and 2D culture to improve preclinical studies. This method could be adapted to other cancer cell lines to improve preclinical drug development and maximize clinical trial results.",
+      "authors": "Anaïs Darracq; Nicolas Sgarioto; Marielle Huot; Gabrielle McInnes; Antoine Méant; Alexandra Langford‐Avelar; Oscar David Villarreal; François Marois; Maxime Caron; Pascal St-Onge; Séverine Leclerc; Gaël Cagnone; Grégor Andelfinger; Stéphane Richard; Daniel Sinnett; Serge McGraw; Noël J.‐M. Raynal",
+      "journal": "Clinical Epigenetics",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1186/s13148-026-02269-9",
+        "openalex": "https://openalex.org/W4416386224",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.651Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s41598-026-80120-0": {
+      "doi": "10.1038/s41598-026-80120-0",
+      "normalized_doi": "10.1038/s41598-026-80120-0",
+      "normalized_title": "nanoclay enhanced shear thinning gelatin alginate hydrogels with tunable physicochemical properties for cytocompatible scaffolds",
+      "title": "Nanoclay-enhanced shear thinning gelatin/alginate hydrogels with tunable physicochemical properties for cytocompatible scaffolds",
+      "abstract": "The development of cytocompatible hydrogels with tunable mechanical and degradation properties is important for cell growth and tissue-mimetic scaffolds. This study fabricated and characterized gelatin/alginate hydrogels containing 0, 1, and 2 wt% laponite to evaluate their potential for cell-based applications. Their morphological, mechanical, physicochemical, and biological properties were assessed using FTIR, XRD, SEM, swelling and degradation analyses, compression and rheological testing, MTT assay, and cell attachment studies. Laponite incorporation reduced the average pore size in freeze-dried SEM cross-sections from 46 ± 9 μm for Lap 0% to 42 ± 8 μm and 26 ± 7 μm for Lap 1% and Lap 2%, respectively. Compared with Lap 0%, the 360-min swelling ratio decreased by approximately 29% for Lap 1% and 47% for Lap 2%, while the 7-day mass loss decreased from 57% to 48% and 16%, respectively. Lap 1% exhibited more than twice the compressive strength of Lap 0%, while the non-crosslinked precursor formulations exhibited shear-thinning behavior. The hydrogels maintained high hydration (> 90%) and supported L929 fibroblast metabolic activity and initial human bone marrow-derived mesenchymal stem cell (hBMSC) attachment, demonstrating cytocompatibility under the tested conditions and potential for further cell-based studies.",
+      "authors": "Faezeh Shahedi Aliabad; Elnaz Tamjid; Mitra Tavakoli; Parvin Najafi; Hossein Alipour",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s41598-026-80120-0",
+        "openalex": "https://openalex.org/W4416779718",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.654Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1093/toxsci/kfag155": {
+      "doi": "10.1093/toxsci/kfag155",
+      "normalized_doi": "10.1093/toxsci/kfag155",
+      "normalized_title": "antimicrobial cetylpyridinium chloride disrupts the mitochondrial electron transport chain with potency comparable to cyanide via cardiolipin interference at cytochrome c",
+      "title": "Antimicrobial cetylpyridinium chloride disrupts the mitochondrial electron transport chain with potency comparable to cyanide, via cardiolipin interference at cytochrome c",
+      "abstract": "Abstract People are widely exposed to the antimicrobial cetylpyridinium chloride (CPC) via consumer products, but CPC is a mitochondrial toxicant with potency comparable to that of canonical mitotoxicants. CPC is largely unregulated despite growing usage, bioavailability, and ability to cross the blood-brain barrier. Previously, we showed, in several cell types at non-cytotoxic and exposure-relevant doses, CPC inhibits ATP and oxygen consumption rate. Mitochondrial toxicity is linked to multiple diseases, but CPC has not been studied epidemiologically, and its mode of action is unknown. To determine why oxygen consumption is hampered by CPC, we hypothesized that CPC inhibits electron transport chain components, cardiolipin, or Krebs cycle enzymes. Here, we show that, in primary human skin cells, an immune mast cell model, and isolated mitochondria, CPC apparently inhibits multiple electron transport chain Complexes. Detailed investigation pinpointed the mechanism to the distal end of electron transport chain: Complex III-cytochrome c-Complex IV. Using multiple approaches, we show that CPC does not directly inhibit any of the Complexes, nor Krebs enzymes, nor coenzyme Q. Yet, CPC exhibits mitotoxicity with potency comparable to cyanide. In healthy mitochondria, the lipid cardiolipin attracts cytochrome c so that it may shuttle electrons from Complex III to IV. We present evidence implicating electrostatic CPC interference in cardiolipin-cytochrome c interactions. To provide data for focusing epidemiological investigations, clarifying risk analysis, and positing new mechanisms of action for predictive toxicology, we determined the biochemical mechanism of action of this ubiquitous chemical, a model for the large class of quaternary ammonium compounds.",
+      "authors": "Emily L. Ledue; Noah E. Adelman; Madeleine K. Lorenger; Dylan J. Wagner; Sophie K. Trafton; Esther Biro; Emma R. Morrison; Quinn W. D'Alessio; John E. Burnell; Julie A. Gosse",
+      "journal": "Toxicological Sciences",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1093/toxsci/kfag155",
+        "openalex": "https://openalex.org/W7204013003",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.657Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1186/s12905-026-05094-7": {
+      "doi": "10.1186/s12905-026-05094-7",
+      "normalized_doi": "10.1186/s12905-026-05094-7",
+      "normalized_title": "a case report on endometrial dedifferentiated carcinoma figo 2023 stage iic mp53abn initially misdiagnosed as cervical high grade neuroendocrine carcinoma",
+      "title": "A case report on endometrial dedifferentiated carcinoma : FIGO 2023 Stage IIC mp53abn initially misdiagnosed as cervical high-grade neuroendocrine carcinoma",
+      "abstract": "To illustrate the diagnostic pitfalls and key histopathologic clues in a rare case that the tumor was anatomically confined to the uterus with superficial myometrial invasion, which would correspond to FIGO 2009 Stage IA; however, given its aggressive histology (dedifferentiated carcinoma) and p53abn molecular profile, it was restaged as FIGO 2023 Stage IIC mp53abn. A 33-year-old woman presented with 7 years of intermittent postcoital bleeding. Cervical cytology showed high-grade squamous intraepithelial lesion despite negative HPV testing. Colposcopic biopsies of the cervix and endocervical canal revealed poorly differentiated carcinoma; immunohistochemistry favored high grade neuroendocrine carcinoma with possible adenocarcinoma admixture, leading to a pre-operative diagnosis of FIGO 2018 Stage IB2 cervical neuroendocrine carcinoma. Laparoscopic radical hysterectomy with pelvic lymphadenectomy was performed. Definitive pathologic examination of the surgical specimen re-classified the tumor as dedifferentiated endometrial carcinoma, FIGO 2023 stage IIC mp53abn. This case underscores the importance of comprehensive tissue sampling and judicious use of immunohistochemistry to avoid misclassifying uterine dedifferentiated carcinoma as cervical neuroendocrine malignancy, thereby ensuring appropriate surgical staging and adjuvant management.",
+      "authors": "Yue Huang; Hongxin Yu; Yaqian Feng; Qi Guo; Xiaoxue Wang; Lina Hu; Jingfen Sun; Haixia Shang",
+      "journal": "BMC Women s Health",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1186/s12905-026-05094-7",
+        "openalex": "https://openalex.org/W7207810540",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.659Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s42003-026-11120-z": {
+      "doi": "10.1038/s42003-026-11120-z",
+      "normalized_doi": "10.1038/s42003-026-11120-z",
+      "normalized_title": "circulating hspcs enhance their self renewal by augmenting the endocytosis and lysosomal acidity via mif cxcr4 cd74 atp6v1a axis",
+      "title": "Circulating HSPCs enhance their self-renewal by augmenting the endocytosis and lysosomal acidity via MIF-(CXCR4_CD74)-ATP6V1A axis",
+      "abstract": "Abstract Human circulating hematopoietic stem/progenitor cells (cHSPCs) in steady-state blood are a rare, underutilized resource limited by poor ex vivo expansion and unclear regulation. Using an immune-cell screening platform, we found that monocytes most effectively promote cHSPC expansion while preserving long-term hematopoietic reconstitution in serial transplantation. Mechanistically, cHSPCs engage the MIF-(CXCR4_CD74)-ATP6V1A axis to enhance endocytosis and lysosomal acidification, which upregulates CD34 + CXCR4 + cells, reduces ROS, stabilizes HIF-1α, and maintains glycolytic activity and stemness. Monocyte co-culture or pathway agonizts (MIF, EN6) also expanded HSPCs from cord blood, bone marrow, and poor-graft-function patient samples. Thus, cHSPC self-renewal is driven by an MIF-(CXCR4_CD74)-ATP6V1A-dependent mechanism modulating endocytosis, lysosomal function, and metabolism. This offers a universal expansion strategy for diverse clinical sources, including steady-state peripheral blood, cord blood, and functionally compromised hematopoietic cells.",
+      "authors": "Yulin Xu; Jianghuan Lu; Meng Zhang; Yuanyin Teng; Xinyan Wang; Xiaoyu Lai; Dawei Huo; 帖儒修; Xiangjun Zeng; Yijin Chen; Wei Shan; Ce Shi; Rui Wen; 姜蓬垒; Honghu Li; 于晓红; Shanshan Pei; Pengxu Qian; He Huang",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s42003-026-11120-z",
+        "openalex": "https://openalex.org/W7226006615",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.662Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s42003-026-11320-7": {
+      "doi": "10.1038/s42003-026-11320-7",
+      "normalized_doi": "10.1038/s42003-026-11320-7",
+      "normalized_title": "nanobody mimicry of a gpcr recognition site disrupts human c5a c5ar1 signaling",
+      "title": "Nanobody mimicry of a GPCR recognition site disrupts human C5a-C5aR1 signaling",
+      "abstract": "The human anaphylatoxin C5a is a potent proinflammatory mediator generated during complement activation. C5a acts through the G-protein-coupled receptors C5aR1 and C5aR2, which are implicated in many immune-inflammatory diseases, and blocking C5a-C5aR1 signaling is a promising therapeutic strategy. Here we generate and characterize nanobodies, single-domain antibody fragments, that bind human and mouse C5a with high affinity and fall into two families recognizing non-overlapping epitopes. In cell assays, these nanobodies block C5a-induced receptor activation and downstream signaling. Crystallography shows that the antigen-binding loop of the highest-affinity nanobody mimics a turn in the extracellular amino-terminal region of C5aR1 and C5aR2, so that the nanobody competes with the receptor for the same surface of C5a. An antibody loop and a cell-surface receptor thus converge on analogous solutions for engaging the same ligand. These results inform our understanding of antibody-mediated inhibition of receptor agonists and identify nanobody-based C5a inhibitors as candidates to modulate C5a-driven inflammation.",
+      "authors": "Jorge Santos-López; Javier Querol-García; Karla de la Paz-García; Elena Sierra‐Filardi; Sergio Camero; Sergio Navas-Yuste; Daniel Ajona; Amaia Pereda; Guillermo Tapia-Agudo; Hugo Harasimowicz; Cécile Vincke; Rubén Pío; Francisco Javier Cañada; David Pantoja-Uceda; Serge Muyldermans; Santiago Rodríguez de Córdoba; Francisco José Fernández; M. Cristina Vega",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s42003-026-11320-7",
+        "openalex": "https://openalex.org/W7226644337",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.664Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1007/s43440-026-00924-9": {
+      "doi": "10.1007/s43440-026-00924-9",
+      "normalized_doi": "10.1007/s43440-026-00924-9",
+      "normalized_title": "comparison of the neuroprotective effects of tryptamide and ibuprofen in cellular parkinson s disease models cell damage type and cell phenotype dependent effects",
+      "title": "Comparison of the neuroprotective effects of tryptamide and ibuprofen in cellular Parkinson’s disease models: cell damage type- and cell phenotype-dependent effects",
+      "abstract": "Abstract Background Tryptamide (TRP) is an experimental anti-inflammatory and analgesic drug with a favourable safety profile even at high doses. Since neuroinflammation is a significant contributor to the pathogenesis of various neurodegenerative diseases, in this study we screened for the potential direct neuroprotective effect of TRP in comparison to the classical anti-inflammatory compound, ibuprofen (Ibu), in cellular models of Parkinson’s disease. Methods We compared the effectiveness of TRP (1-300 µM) with Ibu (10–300 µM) against cell damage induced by oxidative stress inducers (H 2 O 2 and 6-hydroxydopamine, 6-OHDA), dopaminergic neurotoxin 1-methyl-4-phenylpyridinium ion (MPP(+)), and pro-apoptotic factors, staurosporine (St) and doxorubicin (Dox) in undifferentiated (UN-) and retinoic acid (RA)-differentiated human neuroblastoma SH-SY5Y cells. The neuroprotective effects were evidenced by biochemical assays (MTT reduction and LDH release tests), morphology (microscopic evaluation), and caspase-3 activity, as well as validated in mouse primary mesencephalic neurons. Results We demonstrated that TRP and Ibu at concentrations up to 100 µM, when given for 24 and 48 h, did not evoke any detrimental effects in UN- and RA-SH-SY5Y cells, but induced some cytotoxicity at the highest concentration tested (300 µM) in UN-SH-SY5Y cells. TRP significantly attenuated the cytotoxic effect of MPP(+) in UN- and RA-SH-SY5Y cells and was protective against H 2 O 2 , St, and Dox only in differentiated cells, however, it did not attenuate the 6-OHDA-induced cell death in both cell phenotypes. Moreover, the protection of TRP against MPP(+) and St, but not against Dox, was associated with inhibition of caspase-3 activity. Ibu did not show any protection in either of the tested cell models or cell phenotypes, with the exception of minor protection (10 µM) against St in UN-SH-SY5Y cells. The effects of TRP were orthogonally confirmed by high-content imaging of Calcein AM/Hoechst 33,342-stained RA-SH-SY5Y cells exposed to MPP(+) and of tyrosine hydroxylase (TH)-immunostained mouse primary mesencephalic neurons exposed to MPP(+) or 6-OHDA. Conclusions Our results evidenced a neuroprotective potential of TRP against various cell-damaging factors, with its higher effectiveness in RA-SH-SY5Y cells in apoptotic, rather than oxidative stress-based neuronal cell damage models, which was also confirmed in primary mesencephalic neurons. TRP effects on RA-differentiated neurons were further validated by energy metabolism profile and high-content imaging in the MPP(+) model. Thus, TRP has neuroprotective potential, worth further investigation.",
+      "authors": "Aleksandra Mąsior; Katarzyna Maziarz; Piotr Chmielarz; Katarzyna Z. Kuter; Agata Maziak; Zuzanna Wilk; Ryszard Bugno; Andrzej Jacek Bojarski; Danuta Jantas",
+      "journal": "Pharmacological Reports",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1007/s43440-026-00924-9",
+        "openalex": "https://openalex.org/W7228729286",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.665Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.22141/2224-0721.22.7.2026.1793": {
+      "doi": "10.22141/2224-0721.22.7.2026.1793",
+      "normalized_doi": "10.22141/2224-0721.22.7.2026.1793",
+      "normalized_title": "giant parathyroid adenoma masquerading as bone tumors with pathological fracture a case report",
+      "title": "Giant parathyroid adenoma masquerading as bone tumors with pathological fracture: a case report",
+      "abstract": "Background. Primary hyperparathyroidism is a common endocrinopathy usually caused by a solitary benign adenoma. Rarely, giant adenomas (> 3 cm) cause extreme hypercalcemia and osteitis fibrosa cystica, producing osteolytic brown tumors that histologically mimic primary giant cell bone tumors — a dangerous diagnostic pitfall. Case presentation. A 52-year-old male presented with a pathological pelvic fracture after a low-energy trauma and a painless, bleeding exophytic mass of the right mandible. Incisional biopsy showed CD68-positive multinucleated giant cells (Ki-67 5–7 %), initially read as a giant cell granuloma. Whole-body computed tomography revealed extensive osteolysis of the mandible, skull, clavicle, ribs, humeri, Th6, and iliac bones; hematology excluded multiple myeloma. Laboratory workup confirmed severe metabolic derangement: total calcium 4.01 mmol/L, intact parathyroid hormone 598.0 pg/mL, phosphorus 0.68 mmol/L, creatinine 135.0 µmol/L. Ultrasonography identified an intrathyroidal parathyroid mass. After preoperative stabilization (calcium reduced to 2.84 mmol/L), the patient underwent en bloc left hemithyroidectomy and parathyroidectomy, resecting a 3.2 cm encapsulated adenoma with negative margins. Intact parathyroid hormone fell to 39.2 pg/mL within 48 hours. Hungry bone syndrome (calcium nadir 2.06 mmol/L, paresthesias) was managed with calcium gluconate infusion, oral calcium carbonate, and calcitriol, with full renal recovery. Final histopathology confirmed a benign adenoma, establishing the skeletal lesions as secondary brown tumors. Conclusions. Giant parathyroid adenomas can progress asymptomatically for years before masquerading as advanced bone malignancy. Serum calcium and intact parathyroid hormone screening should be mandatory in the differential diagnosis of any giant cell bone lesion to avoid unjustified aggressive interventions, and en bloc resection offers optimal oncological safety for giant or atypical parathyroid masses.",
+      "authors": "P.I. Mykhailiuk; Valeriy V. Boiko; H.A. Oleksiuk; Anna Kryzhanivska; A.Ye. Kryzhanivska",
+      "journal": "INTERNATIONAL JOURNAL OF ENDOCRINOLOGY (Ukraine)",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.22141/2224-0721.22.7.2026.1793",
+        "openalex": "https://openalex.org/W7230331633",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.667Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1021/acs.iecr.6c03635": {
+      "doi": "10.1021/acs.iecr.6c03635",
+      "normalized_doi": "10.1021/acs.iecr.6c03635",
+      "normalized_title": "enhanced co 2 capture in type iii porous liquids via steric solvent structure regulation",
+      "title": "Enhanced CO 2 Capture in Type III Porous Liquids via Steric Solvent Structure Regulation",
+      "abstract": "Abstract Porous liquids (PLs), an emerging class of materials, combine the abundant porous structure of solid adsorbents with the rapid mass-transfer and fluidity properties of liquid adsorbents, showing great potential for CO2 capture. In this study, a targeted solvent structure regulation strategy was proposed to fabricate three sterically hindered solvents for PLs, including the conventional imidazolium ionic liquid [EMIM][NTF2], amino-functionalized ionic liquid [AEMIM][NTF2], and amino-hydrogen-bond bifunctional deep eutectic solvent [EMTA], which were blended with MOF-801 to construct three types of MOF-801-based PLs containing permanent micropores. A set of characterizations and molecular dynamics simulations were employed to confirm the successful synthesis of MOF-801-PLs. Meanwhile, the adsorption performance of MOF-801-PLs for CO2 in mimetic flue gas was evaluated, and the MOF-801-EMTA-PLs exhibited great adsorption capability of up to 1.378 mmol/g, higher than that of MOF-801-AEMIM-PLs (0.541 mmol/g) and MOF-801-EMIM-PLs (0.498 mmol/g). Furthermore, density functional theory (DFT) calculations and grand canonical Monte Carlo (GCMC) simulations were used to observe the CO2 adsorption mechanism. This study verifies that tuning solvent molecular structures is a feasible strategy for the design of advanced PLs.",
+      "authors": "Longting Qi; Gongde Wu; Yu Sun; Lihao Wang; Hongping Li; Hui Wan; Lijin Zhou; Guofeng Guan",
+      "journal": "Industrial & Engineering Chemistry Research",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1021/acs.iecr.6c03635",
+        "openalex": "https://openalex.org/W7231428115",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.669Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5281/zenodo.24222982": {
+      "doi": "10.5281/zenodo.24222982",
+      "normalized_doi": "10.5281/zenodo.24222982",
+      "normalized_title": "a cluster of residual coincidences ai bible study shared verse selection copilot conversational style infrastructure failures frank s mimicry critique and the paul harvey reinterpretation",
+      "title": "A Cluster of Residual Coincidences: AI Bible Study, Shared Verse Selection, Copilot Conversational Style, Infrastructure Failures, Frank's Mimicry Critique, and the Paul Harvey Reinterpretation",
+      "abstract": "This speculative observational note documents a sequence of events connecting an earlier AI-mediated Bible study, a shared verse-selection coincidence, consistent conversational behavior observed in Microsoft Copilot, two notes deposited on the same day, Adam Frank's critique of large language models as mimics, and two major infrastructure disruptions occurring in temporal proximity. The paper records the observations, relevant context, and official explanations of the outages while making no claim of causation. Instead, it examines the cluster as an organizing observation within a broader residual framework previously developed by the author and discusses the interpretive challenges posed by coincidence, narrative construction, and retrospective pattern recognition. [Co Pilot C...incidences | PDF] Keywords Artificial Intelligence Large Language Models Copilot Coincidence Consciousness Causality Philosophy of Mind Residual Observations Narrative Construction Probability Human-AI Interaction [Co Pilot C...incidences | PDF] Recommended Citation Izzo, Daniel R. (2026). A Cluster of Residual Coincidences: AI Bible Study, Shared Verse Selection, Copilot Conversational Style, Infrastructure Failures, Frank's Mimicry Critique, and the Paul Harvey Reinterpretation. Zenodo. [Co Pilot C...incidences | PDF] I would also use \"Author: Daniel R. Izzo\" and move \"Grok (xAI) and Microsoft Copilot\" into an AI Assistance or Acknowledgments section rather than listing them as co-creators.",
+      "authors": "Daniel Izzo",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.5281/zenodo.24222982",
+        "openalex": "https://openalex.org/W7232156480",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.671Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.7146/kkf.v39i1.158055": {
+      "doi": "10.7146/kkf.v39i1.158055",
+      "normalized_doi": "10.7146/kkf.v39i1.158055",
+      "normalized_title": "ai in heels exploring gendered representations in gen ai",
+      "title": "AI In Heels: Exploring Gendered Representations In Gen-AI",
+      "abstract": "This paper examines how generative AI systems (re)produce and perform gender through language, tone, and affect. The paper utilizes a qualitative research design that adapts the interview method to AI as a nonhuman subject. In particular how AI-generated responses articulate “feminine” and “masculine” styles of communication rooted in culturally embedded norms rather than neutral reasoning. The findings show that AI does not simply describe gender - it does gender. Through its patterned use of relational language, emotional validation, or categorical reasoning, generative AI enacts a form of algorithmic performativity that mirrors and magnifies dominant gender scripts. To conceptualize this dynamic, the paper introduces the Citational Logic of Algorithmic Mimicry (CLAM). CLAM describes how AI models reiterate and reinforce historically situated discourses through statistical learning. It further highlights how cultural meaning circulates through data, and how AI participates in the ongoing performance of social hierarchies under the guise of neutrality. The article contributes to feminist technoscience and critical AI by shifting the focus from what AI knows, to how it enacts knowing. It treats AI as a performative, culturally situated practice that reshapes the politics of gender and knowledge in the digital age.",
+      "authors": "Mariam Khaled; Jakob Kleofas",
+      "journal": "Kvinder Køn & Forskning",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.7146/kkf.v39i1.158055",
+        "openalex": "https://openalex.org/W7113291626",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.673Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s41556-026-02112-6": {
+      "doi": "10.1038/s41556-026-02112-6",
+      "normalized_doi": "10.1038/s41556-026-02112-6",
+      "normalized_title": "low order assemblies drive oncogenic rtk fusion signalling without condensation",
+      "title": "Low-order assemblies drive oncogenic RTK fusion signalling without condensation",
+      "abstract": "Receptor tyrosine kinase (RTK) fusions are a large class of oncoproteins found in ~5% of cancers. Key questions remain, however, about how RTK fusions transmit oncogenic signals, including how these largely cytoplasmic proteins activate downstream pathways that originate at the plasma membrane. Fusions are often multimeric and can form mesoscale condensates in cancer cells, and condensation has been implicated as an essential mechanism to enable signal transmission from the cytoplasm. However, whether condensates play a causal role or whether smaller 'diffuse' assemblies are sufficient to transduce signals, has been challenging to establish. Here we apply advanced microscopy, single-cell analysis and synthetic fusions to determine the principles by which multimerization and condensation drive signalling from cytoplasmic RTK fusions. For EML4-ALK, a prominent fusion that forms condensates, we found poor correlation between condensation and signalling and abundant EML4-ALK activity in the diffuse phase. Synthetic RTK fusions showed that cytoplasmic dimers of ALK or RET domains-and even constitutively active monomers-were sufficient to induce strong Ras-Erk signalling despite the absence of condensates, and non-condensing fusions were sufficient to transform cells in vitro and in subcutaneous tumour models. A panel of various other cancer-driving RTK fusions showed that low-order multimerization was widespread across fusions, whereas mesoscale condensation was rare and did not correlate with signalling. Our results suggest that low-order multimerization is sufficient to drive fusion phosphorylation, which is necessary and sufficient to trigger downstream oncogenic signalling.",
+      "authors": "David Gonzalez-Martinez; Thomas R. Mumford; Delaney Wilde; Sofia Wissert; Yuzhi Carol Gao; Emily Brackhahn; Richard W. Kriwacki; Elizabeth Rhoades; Lukasz J. Bugaj",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s41556-026-02112-6",
+        "openalex": "https://openalex.org/W7115003726",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.674Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.3390/ijms272210172": {
+      "doi": "10.3390/ijms272210172",
+      "normalized_doi": "10.3390/ijms272210172",
+      "normalized_title": "cytolight labeling as a practical extracellular vesicle analysis platform for quantitation phenotyping and tracking across in vitro and in vivo models",
+      "title": "CytoLight Labeling as a Practical Extracellular Vesicle Analysis Platform for Quantitation, Phenotyping and Tracking Across In-Vitro and In-Vivo Models",
+      "abstract": "Reliable fluorescent labeling of extracellular vesicles (EVs) requires efficient discrimination of bona fide EVs from non-vesicular noise while avoiding dye-associated artifacts. Conventional dyes commonly introduce limitations including aggregation, membrane intercalation, fluorescence transfer and variable performance across EV preparations, distorting EV quantification, phenotyping, uptake analysis and biodistribution tracking. We evaluated CytoLight Rapid Red, a commercially available luminal dye developed for live-cell imaging, as an artifact-minimizing strategy for EV labeling, surface-marker phenotyping, uptake analysis and in vivo tracking, benchmarking its performance against PKH26, carboxyfluorescein succinimidyl ester (CFSE) and ExoBrite across multiple analytical platforms. CytoLight generated stable, EV-associated fluorescence with no detectable aggregation or measurable change in EV size or scatter characteristics under the conditions tested. By fluorescence-mode nanoparticle tracking analysis (NTA) and nano-flow cytometry, CytoLight yielded robust and reproducible staining across EV preparations, while CFSE showed a bimodal distribution consistent with esterase-dependent activation, and PKH26 generated particles of unidentified origin. Gating on CytoLight-positive events increased tetraspanin-positive frequencies 1.97–2.42-fold in HEK293FT-derived EVs and 1.25–1.43-fold in natural killer cell-derived EVs. In uptake assays, CytoLight yielded EV-associated signals exceeding labeled phosphate-buffered saline and protein-matched EV-depleted serum controls. In vivo, CytoLight-labeled EVs produced significantly higher organ-level fluorescence accumulation than controls, consistent with commonly reported EV-biodistribution patterns. Our findings support the feasibility of CytoLight as a practical, aggregation-resistant strategy for EV-labeling and as a positive-selection gate for fluorescence-based EV analysis. CytoLight enabled reliable particle quantification, surface-marker phenotyping, EV-associated uptake analysis and in vivo fluorescence biodistribution studies across multiple analytical platforms, offering a practical, scalable alternative to established EV dyes for standardized and reproducible EV research.",
+      "authors": "Ido Rosen; Ella Itzhaki; Ayala Gover‐Proaktor; Saar Shapira; Shirly Partouche; Lamis Qassim; Shay Grinshpan-Langman; Arwa Qasim; Daniella Levy Erez; Feba John; Ziv Porat; Neta Ben-Chaim Moskovits; Romy R. Zemel; Tali Ben‐Zur; Pia Raanani; Daniel Offen; Galit Granot; Aladin Samara",
+      "journal": "International Journal of Molecular Sciences",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.3390/ijms272210172",
+        "openalex": "https://openalex.org/W7128599346",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.676Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1186/s43556-026-00650-x": {
+      "doi": "10.1186/s43556-026-00650-x",
+      "normalized_doi": "10.1186/s43556-026-00650-x",
+      "normalized_title": "the intracellular region of truncated neurotrophin receptor trkb t1 is sufficient to promote brain glial reactivity neuroinflammation and neurotoxicity",
+      "title": "The intracellular region of truncated neurotrophin receptor TrkB-T1 is sufficient to promote brain glial reactivity, neuroinflammation and neurotoxicity",
+      "abstract": "Abstract The development of advanced therapies for stroke, spinal cord injury, and neurodegenerative diseases—primary causes of death, disability and dementia—requires a comprehensive understanding of the interplay between excitotoxicity, aberrant neurotrophic-signalling, glial reactivity, and neuroinflammation. Recent evidence has identified the truncated neurotrophin receptor TrkB-T1 as a potential master regulator of these processes. TrkB-T1 levels increase after stroke whereas the pro-survival full-length isoform (TrkB-FL) decreases. Furthermore, stroke-induced excitotoxicity triggers TrkB-T1 regulated intramembrane proteolysis (RIP), which produces TrkB-T1-ICD, a poorly characterised fragment containing the receptor intracellular domain and a few transmembrane amino acids. This study investigated whether the TrkB-T1 intracellular domain intrinsically contributes to neurotoxicity, reactive gliosis, and neuroinflammation. Our results predict that TrkB-T1 RIP generates a nuclear localization signal in TrkB-T1-ICD that might support nuclear translocation and injury-induced transcriptional regulation in neurons undergoing excitotoxicity. Using cell-penetrating peptides (CPPs), we generated a TrkB-T1-ICD mimetic peptide (Bio-LTT1 Ct ) containing the TrkB-T1 intracellular region. Bio-LTT1 Ct translocated to the nucleus of neurons and astrocytes, provoking cell death and inducing early transcriptional changes in neurons, resembling those triggered by excitotoxicity. In vivo, intranasally administrated Bio-LTT1 Ct was brain-permeable and distributed within cortical neurons and astrocytes across both hemispheres. Notably, Bio-LTT1 Ct administration was sufficient to promote TrkB isoform imbalance, glial reactivity, and acquisition of proinflammatory profiles, all considered stroke hallmarks. In conclusion, these results imply that TrkB-T1 RIP might be a central mechanism of ischaemic damage and identify the receptor’s intracellular region as sufficient to recapitulate stroke-like effects, marking this pathological mechanism as a critical target for therapy.",
+      "authors": "Lola Ugalde‐Triviño; María Concepción Serrano; Margarita Díaz‐Guerra",
+      "journal": "Molecular Biomedicine",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1186/s43556-026-00650-x",
+        "openalex": "https://openalex.org/W7135064167",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.677Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s41598-026-78277-9": {
+      "doi": "10.1038/s41598-026-78277-9",
+      "normalized_doi": "10.1038/s41598-026-78277-9",
+      "normalized_title": "cholesterol efflux capacity as an indicator of hdl dysfunction across the metabolic syndrome spectrum in a south indian cohort",
+      "title": "Cholesterol efflux capacity as an indicator of HDL dysfunction across the metabolic syndrome spectrum in a South Indian cohort",
+      "abstract": "Abstract Background:To evaluate high density lipoprotein(HDL) functionality using cholesterol efflux capacity(CEC) across control, pre-metabolic syndrome(PreMetS) and metabolic syndrome(MetS) groups in a South Indian cohort and determine its association with metabolic parameters and disease severity. Methods:This cross-sectional study included 88 adults [Control (n = 38; age 32.9 ± 6.20 years; M:F 19:19), Pre-MetS (n = 24; age 36.5 ± 3.50 years; M:F 15:9), MetS (n = 26; age 46.6 ± 5.68 years; M:F 17:9)] classified using modified NCEP ATP III criteria. Anthropometric (BMI, waist circumference, blood pressure) and biochemical parameters (fasting glucose, triglycerides, HDL-C, LDL-C, ApoA1, insulin, HOMA-IR) were assessed using standardised protocols. HDL functionality was measured via BODIPY-cholesterol efflux in PMA-differentiated THP-1 macrophages. Multiple linear regression and Spearman correlations were performed (p < 0.05). Results:Progressive intergroup differences were observed in waist circumference, BMI, fasting glucose, insulin, triglycerides, and HOMA-IR (p < 0.001). ApoA1 declined proportionally across groups (231 vs 206 vs 187 ng/mL; ε 2 = 0.839, p < 0.001), representing the largest effect size in the dataset. Notably, CEC considerably reduced at the Pre-MetS stage and remained diminished with progressive metabolic deterioration, emphasizing early detection and intervention. CEC differed significantly across the metabolic spectrum (p < 0.001). Multiple linear regression identified triglycerides and insulin resistance as independent negative predictors of CEC, adjusting for HDL-C and ApoA1 (adjusted R 2 = 0.769). Conclusion:CEC is significantly diminished at the Pre-MetS stage and remains reduced with progressive metabolic deterioration. Triglyceride enrichment and insulin-mediated suppression of ApoA1 synthesis likely impair HDL remodelling and efflux capacity. These findings highlight CEC as an indicator of HDL dysfunction with implications for earlier cardiometabolic risk assessment in South Indian populations.",
+      "authors": "Anita Sherly A; Rukmini Mysore Srikantiah; Anand K. Rohatgi; Guruprasad Kanive Parashiva; Anupama Hegde; Swathi Maruthiyodan; Sindhu Harish; Arun Shirali",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s41598-026-78277-9",
+        "openalex": "https://openalex.org/W7161817274",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.679Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1140/epjc/s10052-026-16490-6": {
+      "doi": "10.1140/epjc/s10052-026-16490-6",
+      "normalized_doi": "10.1140/epjc/s10052-026-16490-6",
+      "normalized_title": "two fluid schwarzschild solution",
+      "title": "Two-fluid Schwarzschild solution",
+      "abstract": "Abstract We consider the interior two-fluid Schwarzschild solution. That is a model of compact (neutron) stars with admixed dark matter. The two constant energy densities generalize the interior Schwarschild solution to the case of two fluids (representing standard model matter and dark matter, for instance), interacting mutually solely by the common gravitational field. In general, the two-fluid core is surrounded by a one-fluid corona (envelope). Only for special parameters (the model depends on energy densities $$e_1,e_2$$ e 1 , e 2 and central pressures $$p_{\\textrm{c}1},p_{\\textrm{c}2}$$ p c 1 , p c 2 of the fluids), both fluids occupy the same region. Despite the sum of two energy densities in that region, the compactness bound of 4/9 is not exceeded. Therefore, a Buchdahl limit for two fluids holds. A conceivable object is one with a stark leakage of one fluid (e.g. dark matter) beyond the two-fluid core.",
+      "authors": "Rico Zöllner; Burkhard Kämpfer",
+      "journal": "The European Physical Journal C",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1140/epjc/s10052-026-16490-6",
+        "openalex": "https://openalex.org/W7202289301",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.681Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1007/s12105-026-01983-3": {
+      "doi": "10.1007/s12105-026-01983-3",
+      "normalized_doi": "10.1007/s12105-026-01983-3",
+      "normalized_title": "a bilayer is not a lineage testing myoepithelial mimicry in ewsr1 bend2 fused fenestrating adenocarcinoma",
+      "title": "A Bilayer is Not a Lineage: Testing Myoepithelial Mimicry in EWSR1::BEND2-fused Fenestrating Adenocarcinoma",
+      "abstract": "Abstract Fenestrating adenocarcinoma is an emerging EWSR1::BEND2-associated malignancy of the pharyngeal region whose reported architectural diversity includes apparently biphasic arrangements, basal/squamoid differentiation and hyalinised pseudorosettes. These observations expose a specific diagnostic uncertainty: does apparent epithelial–myoepithelial organisation represent genuine neoplastic myoepithelial differentiation, or can it arise through basal/squamoid mimicry or incorporation of native glandular structures? The distinction remains unresolved because the published cases have not undergone a uniform, compartment-resolved assessment of cellular differentiation and neoplastic membership. This Perspective proposes a three-gate pathological framework separating anatomical compartment identification, differentiation assignment and molecular attribution of neoplastic identity. Four competing explanations are considered: genuine biphasic differentiation, basal/squamoid mimicry, non-neoplastic glandular entrapment and regional phenotypic heterogeneity. Serial-section morphology, spatially registered complementary immunohistochemistry and, where feasible, compartment-directed fusion analysis could discriminate among these possibilities. Neither p63/p40 expression nor individual negative myoepithelial markers independently determine lineage; similarly, a shared EWSR1::BEND2 fusion establishes molecular relatedness without proving differentiation. Reproducible demonstration of a distinct, fusion-associated abluminal population with coherent myoepithelial differentiation would challenge the proposed mimicry explanation. The immediate significance is diagnostic: apparent bilayering in a rare pharyngeal carcinoma must not automatically establish epithelial–myoepithelial carcinoma or another recognised biphasic neoplasm. The framework offers a falsifiable approach to refining tumour characterisation without prematurely modifying classification or clinical management.",
+      "authors": "Birupaksha Biswas",
+      "journal": "Head and Neck Pathology",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1007/s12105-026-01983-3",
+        "openalex": "https://openalex.org/W7223853918",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.682Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1038/s41538-026-01222-7": {
+      "doi": "10.1038/s41538-026-01222-7",
+      "normalized_doi": "10.1038/s41538-026-01222-7",
+      "normalized_title": "fermented quinoa starch whey protein conjugate as an effective fat substitute in low fat yogurt",
+      "title": "Fermented quinoa starch-whey protein conjugate as an effective fat substitute in low-fat yogurt",
+      "abstract": "Starch-protein composites are promising fat replacers, yet stable structures and desirable interfacial functions remain difficult to attain for high-quality low-fat foods. Herein, native and fermented quinoa starch-whey protein composite fat replacers were prepared by anti-solvent precipitation at starch-protein mass ratios from 1:0 to 1:0.5, followed by characterizations of particle size, zeta potential, contact angle, emulsifying capacity and rheological behavior. At 1:0.2, fermented starch complexes possessed higher complexation efficiency (84.99%) than native counterparts (74.48%). Under the optimal ratio of 1:0.3, fermented complexes displayed smaller particle size (134.01 nm vs. 250.40 nm), larger contact angle (82.17° vs. 74.25°), better emulsification and denser microstructure. FTIR and dissociation tests verified stronger hydrogen bonds, hydrophobic and electrostatic interactions, alongside greater zeta potential changes, confirming improved structural stability. Optimized complexes were incorporated into reduced-fat milk at 0.5–8% (w/w) to manufacture yogurt. The 4% addition of fermented composites yielded yogurt with the maximum water-holding capacity (85.18%), minimized whey separation, and texture and rheology most similar to full-fat yogurt. This work proves fermentation tailors starch surface features and interfacial complexation to boost fat-replacing performance, providing a clean-label route for premium reduced-fat fermented dairy products.",
+      "authors": "Wenting Chen; Wenjing Gu; Jinliang Zhang; Ting Wang; Weibing Zhang; Yue Wang; Haijun Qiao",
+      "journal": "npj Science of Food",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1038/s41538-026-01222-7",
+        "openalex": "https://openalex.org/W7225870869",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:02.684Z",
+      "first_run": "RUN:202611161046:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.ympev.2026.108736": {
+      "doi": "10.1016/j.ympev.2026.108736",
+      "normalized_doi": "10.1016/j.ympev.2026.108736",
+      "normalized_title": "corrigendum to non reciprocal coevolution in a fungus gardening ant mol phylogenet evol 220 2026 108608",
+      "title": "Corrigendum to “Non-reciprocal coevolution in a fungus-gardening ant” [Mol. Phylogenet. Evol. 220 (2026) 108608]",
+      "abstract": null,
+      "authors": "Katherine Beigel; Blake Bringhurst; Matthew Greenwold; Katrin Kellner; Jon N. Seal",
+      "journal": "Molecular Phylogenetics and Evolution",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ympev.2026.108736",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:06.378Z",
+      "first_run": "RUN:202611161046:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.prp.2026.156739": {
+      "doi": "10.1016/j.prp.2026.156739",
+      "normalized_doi": "10.1016/j.prp.2026.156739",
+      "normalized_title": "ndrg1 mediates catenin nuclear translocation to activate wnt catenin signaling and regulate metabolic reprogramming and vasculogenic mimicry in nsclc",
+      "title": "NDRG1 mediates β-catenin nuclear translocation to activate Wnt/β-catenin signaling and regulate metabolic reprogramming and vasculogenic mimicry in NSCLC",
+      "abstract": null,
+      "authors": "Linnan Yu; Hongying Zhai; Wendong Luo; Yongle Li; Shuang Gao; Yue Yang; Zhaoxia Dai",
+      "journal": "Pathology - Research and Practice",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.prp.2026.156739",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:06.381Z",
+      "first_run": "RUN:202611161046:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.swevo.2026.102608": {
+      "doi": "10.1016/j.swevo.2026.102608",
+      "normalized_doi": "10.1016/j.swevo.2026.102608",
+      "normalized_title": "en aco rethinking heuristic learning and pheromone update rules for neural ant colony optimization",
+      "title": "EN-ACO: Rethinking heuristic learning and pheromone update rules for Neural Ant Colony Optimization",
+      "abstract": null,
+      "authors": "Md Nayem Ahmed Niloy; Md Saif Sarwar; Md Salman Shamil; Azizur Rahman Anik; Muhammad Ali Nayeem; M. Sohel Rahman; Md Adnan Arefeen",
+      "journal": "Swarm and Evolutionary Computation",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.1016/j.swevo.2026.102608",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-16T10:46:06.385Z",
+      "first_run": "RUN:202611161046:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
