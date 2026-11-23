@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16T10:46:02.874Z",
+  "generated": "2026-11-23T11:57:28.561Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -7785,6 +7785,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.biomaterials.2026.124764"
         }
       ]
     },
@@ -7815,6 +7820,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ejphar.2026.179498"
         }
       ]
     },
@@ -7845,6 +7855,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.nanoen.2026.112605"
         }
       ]
     },
@@ -8415,6 +8430,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ympev.2026.108736"
         }
       ]
     },
@@ -8445,6 +8465,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.prp.2026.156739"
         }
       ]
     },
@@ -8468,6 +8493,696 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-11-16T10:46:06.385Z",
       "first_run": "RUN:202611161046:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.seppur.2026.140944": {
+      "doi": "10.1016/j.seppur.2026.140944",
+      "normalized_doi": "10.1016/j.seppur.2026.140944",
+      "normalized_title": "continuous flow enrichment and removal of perfluorooctanoic acid from complex aqueous samples by superamphiphilic wood mimetic cryogel",
+      "title": "Continuous flow enrichment and removal of perfluorooctanoic acid from complex aqueous samples by superamphiphilic wood mimetic cryogel",
+      "abstract": null,
+      "authors": "Hongchuan Wang; Xinqi Wang; Xiaomeng Wang; Qiwei Pan; Zhiyong Chen",
+      "journal": "Separation and Purification Technology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.seppur.2026.140944",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:27.286Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.64488/kwmij.v2i2.63": {
+      "doi": "10.64488/kwmij.v2i2.63",
+      "normalized_doi": "10.64488/kwmij.v2i2.63",
+      "normalized_title": "body form and architectural elements for conservation led daylight optimization in cultural museum a case study of ikom cross river state nigeria",
+      "title": "Body Form and Architectural Elements for Conservation-Led Daylight Optimization in Cultural Museum: A Case Study of Ikom, Cross River State, Nigeria",
+      "abstract": "Daylight is a valued architectural resource in museum design, yet uncontrolled daylight exposes cultural artifacts to fading, embrittlement, colour change, ultraviolet degradation, glare, and thermal stress.This exploratory article examines how the body form and architectural elements of a cultural museum in Ikom, Cross River State, Nigeria, can optimize daylight while protecting light-sensitive artifacts. Using an exploratory, mixed-methods, design-based approach, and the study integrates literature review, climate and site analysis, cultural heritage assessment, case-study review, and daylight-performance simulation. The article proposes a “Sheltered Grove of Memory” concept: a compact, clustered museum form in which bright public and circulation spaces are separated from low-light, conservation-controlled galleries. The proposed strategy uses deep-plan gallery cores, shaded courtyards, high-level clerestories, roof monitors, light wells, external shading fins, light shelves, diffusing ceilings, ultraviolet-filtered glazing, and automated shading. Conservation thresholds guide the design: a maximum of approximately 50 lux for highly sensitive artifacts, 150–200 lux for moderately sensitive artifacts, and up to 300 lux for durable materials such as stone, ceramic, and metal. The study argues that successful tropical museum daylighting depends not on maximizing transparency but on controlling luminous contrast, solar exposure, and cumulative light dosage",
+      "authors": "Charles Bassey Ephraim; Eugene Ehimatie Atamewan",
+      "journal": "Knowledge Web Multidisciplinary International Journal",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.64488/kwmij.v2i2.63",
+        "openalex": "https://openalex.org/W7233225145",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.385Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.66224/hjcmed.1.1.9": {
+      "doi": "10.66224/hjcmed.1.1.9",
+      "normalized_doi": "10.66224/hjcmed.1.1.9",
+      "normalized_title": "frequency of dyslipidemia and associated factors among patients with helicobacter pylori infection attending an academic referral center in northern iran",
+      "title": "Frequency of Dyslipidemia and Associated Factors Among Patients with Helicobacter pylori Infection Attending an Academic Referral Center in Northern Iran",
+      "abstract": "Helicobacter pylori infection is one of the most common chronic bacterial infections worldwide and, beyond mucosal gastroduodenal pathology, has been linked to systemic extra-gastrointestinal manifestations including altered serum lipid homeostasis and accelerated atherogenesis. Dyslipidemia is a major modifiable risk factor for ischemic heart and cerebrovascular disease. To determine the frequency of dyslipidemia and analyze its association with demographic, clinical and lifestyle variables among patients with H. pylori infection attending the Razi Educational-Medical Center in Rasht, Northern Iran. This cross-sectional analytical study was conducted on 200 patients with confirmed H. pylori infection (established by histopathology of endoscopic gastric biopsies) during 2021-2022. Demographic data, anthropometric parameters (BMI), lifestyle variables (smoking), chronic comorbidities and fasting serum lipid profile (total cholesterol [TC], triglycerides [TG], HDL-C and LDL-C) were extracted from clinical records and the laboratory server. Statistical analysis was performed with SPSS version 26 using the Chi-square test, independent t-test and Fisher's exact test at a significance level of P<0.05. Of the 200 patients studied, 137 (68.5%) had dyslipidemia and 63 (31.5%) did not. The mean age was 59.72 +/- 16.84 years; 87 patients (43.5%) were male and 113 (56.5%) were female. Mean TC, TG, HDL-C and LDL-C were 185.08 +/- 28.41, 136.06 +/- 46.11, 48.79 +/- 8.41 and 118.15 +/- 24.36 mg/dL, respectively. Applying NCEP-ATP III criteria, elevated LDL-C was present in 118 patients (95% CI: 61.9%-74.6%). Age, sex, occupation, BMI, smoking and comorbidities were not significantly associated with dyslipidemia (P>0.05), whereas a positive family history of dyslipidemia showed a significant association (P=0.017). Dyslipidemia was highly prevalent (68.5%) among patients with H. pylori infection in this Northern Iranian referral center, supporting a possible association between the infection and altered lipid metabolism. Classical demographic factors were not independently associated, highlighting the possible direct pro-atherogenic role of chronic H. pylori infection.",
+      "authors": "Farzane Rouhibakhsh; Navid Pourzardasht; Fatemeh Kheradkish; Paridokht Karimian",
+      "journal": "Hyrcanian Journal of Clinical Medicine",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.66224/hjcmed.1.1.9",
+        "openalex": "https://openalex.org/W7236703286",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.388Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.3301/rol.2026.37": {
+      "doi": "10.3301/rol.2026.37",
+      "normalized_doi": "10.3301/rol.2026.37",
+      "normalized_title": "low cost photogrammetry as a tool to enhance and preserve fossil collections an example applied to pleistocene molluscs from gravina in puglia murgeopark southern italy",
+      "title": "Low cost photogrammetry as a tool to enhance and preserve fossil collections: an example applied to Pleistocene molluscs from Gravina in Puglia (MurGEopark - Southern Italy)",
+      "abstract": "High-resolution photogrammetry has become a pivotal tool in palaeontology for scientific documentation, morphometric analysis, and virtual heritage preservation. This study details the photogrammetric workflow implemented to digitise Pleistocene fossil molluscs sampled near Gravina in Puglia (Southern Italy). A significant portion of these specimens corresponds to the fossil fauna originally investigated by Arcangelo Scacchi (1810–1893), who in 1835 described 16 new species from this area, most of which remain valid taxa. Because Scacchi’s original historical collection in Naples is currently incomplete, recent field resampling and cutting-edge 3D digitisation are crucial for integrating and preserving this historical archive. The resulting high-fidelity 3D models, characterized by an accurate surface geometry, not only support rigorous scientific documentation but also represent a valuable digital asset to enhance geo-education, geoconservation, and public dissemination within the recently designated MurGEopark UNESCO Global Geopark (UGGp).",
+      "authors": "Elio Lippolis",
+      "journal": "Rendiconti online della Società Geologica Italiana",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.3301/rol.2026.37",
+        "openalex": "https://openalex.org/W7214742266",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.391Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.24200/jonus.vol12iss1pp20-36": {
+      "doi": "10.24200/jonus.vol12iss1pp20-36",
+      "normalized_doi": "10.24200/jonus.vol12iss1pp20-36",
+      "normalized_title": "moderating effect of governance policies between strategic human resource management practices and organizational performance of halal food manufacturing in malaysia",
+      "title": "Moderating effect of governance policies between strategic human resource management practices and organizational performance of halal food manufacturing in Malaysia",
+      "abstract": "Background and Purpose: In Malaysia, the process of positioning halal-branded products internationally has challenges in enhancing the performance and management of halal food manufacturers. This underscores the necessity of integrating human resources, strategic management, and governance policies (PTU) to enhance performance while remaining competitive in the sector. This paper addresses the connection between Strategic Human Resource Management (SHRM) as well as organization performance based on the governance policy as a moderating variable in enhancing halal awareness among the food manufacturers Methodology: The study utilized a quantitative design, as it was based on the Resource-Based View (RBV) as well as Institutional Theory (IT), which required gathering data from 265 respondents in Malaysian companies producing halal-certified food via purposive sampling. Statistical analysis was performed descriptively and inferentially using SPSS and SmartPLS 4 software. Findings: The evaluation indicates that both SHRM and governance policy exert a substantial influence on organizational performance (OPERF). However, the policy of governance fails to significantly influence the connection between SHRM as well as performance. These findings indicate the relevance of measures to improve governance, development of halal talents, and SHRM practices within the halal food sector. Contributions: As educators and policymakers, there is a need to inculcate a combination of halal governance principles and SHRM frameworks into curriculum and training programs. This provides food manufacturers with knowledge and expertise to abide by regulatory frameworks and increase competitiveness in the global arena. The paper contains important insights for the stakeholders as it highlights the strategic nature of SHRM and PTU in enhancing a sustainable and competitive halal ecosystem. Keywords: Governance policies (PTU), strategic human resource management (SHRM), organizational performance (OPERF), halal food manufacturing, Malaysia. Cite as: Abdul Malek, J., Lim, S., & Tahir, Z. (2026). Moderating effect of governance policies between strategic human resource management practices and organizational performance of halal food manufacturing in Malaysia. Journal of Nusantara Studies, 12(1), 20-36. http://dx.doi.org/10.24200/jonus.vol12iss1pp20-36",
+      "authors": "Siti Nurul Husna Omar; Azlinzuraini Ahmad; Sarina Ismail; Mohd Nizam Lani; Naema Omar",
+      "journal": "Journal of Nusantara Studies (JONUS)",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.24200/jonus.vol12iss1pp20-36",
+        "openalex": "https://openalex.org/W7219789234",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.392Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.3748/wjg.123590": {
+      "doi": "10.3748/wjg.123590",
+      "normalized_doi": "10.3748/wjg.123590",
+      "normalized_title": "gilbert syndrome masked by recurrent choledocholithiasis a case report",
+      "title": "Gilbert syndrome masked by recurrent choledocholithiasis: A case report",
+      "abstract": "BACKGROUND Gilbert syndrome (GS) is a common hereditary condition characterized by unconjugated hyperbilirubinemia due to reduced uridine diphosphate-glucuronosyltransferase 1A1 (UGT1A1 ) activity. Although GS is traditionally considered benign, its association with biliary tract disease is increasingly recognized. CASE SUMMARY We report a case illustrating the diagnostic challenge of GS masquerading as refractory cholestatic liver disease. A 40-year-old man with an 18-year history of intermittent jaundice developed recurrent obstructive jaundice caused by common bile duct stones. Despite three endoscopic retrograde cholangiopancreatography procedures, hyperbilirubinemia persisted. Liver biopsy demonstrated cholestatic hepatitis, and whole-genome sequencing identified a homozygous UGT1A1 missense variant, confirming GS complicated by secondary choledocholithiasis. Following complete ductal clearance and longitudinal follow-up, bilirubin levels returned to baseline. CONCLUSION This case highlights the importance of recognizing GS in recurrent biliary obstruction to avoid unnecessary invasive procedures.",
+      "authors": "Hao Cheng; Lin-Hui Hu; Gui-Qiang Wang; Na Huo; Yan Wang",
+      "journal": "World Journal of Gastroenterology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.3748/wjg.123590",
+        "openalex": "https://openalex.org/W7208794336",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.393Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.3748/wjg.123358": {
+      "doi": "10.3748/wjg.123358",
+      "normalized_doi": "10.3748/wjg.123358",
+      "normalized_title": "identification of region specific signaling modules governing crohn s pathogenesis via mass spectrometry based integrative acetyl proteomics",
+      "title": "Identification of region-specific signaling modules governing Crohn’s pathogenesis via mass spectrometry-based integrative acetyl-proteomics",
+      "abstract": "BACKGROUND Crohn’s disease (CD), a subtype of inflammatory bowel disease, is characterized by chronic inflammation affecting the entire gastrointestinal tract. Intestinal damage and subsequent disability caused by CD represent a growing global health concern, yet the molecular basis underlying its segmental heterogeneity remains poorly understood. AIM To construct a regional acetylome within different colonic segments and to determine the acetylation response to ileocolonic inflammation. METHODS Using colon tissue from distinct anatomical segments of CD rat models and normal controls, we performed quantitative acetyl-proteomics based on antibody enrichment coupled with mass spectrometry, as well as 16S sequencing of the gut microbiota. Targeted parallel reaction monitoring (PRM) was employed to validate the reliability of the discovery proteomics. RESULTS We constructed a spatial landscape of the colonic acetylome, identifying 4457 acetylation sites within 1476 acetylated proteins. Immune-regulatory signaling pathways were enriched, including Nucleotide-binding oligomerization domain-containing protein 2-receptor-interacting serine/threonine-protein kinase 2, mitogen-activated protein kinase, nuclear factor kappa-B and signal transducer and activator of transcription 3-Janus Kinase. Bioinformatic analyses integrating acetylome and microbiome data further revealed acetylation-associated alterations and their interactions with the gut microbiota, which may contribute to dysbiosis, providing new insights into CD’s segmental heterogeneity. PRM validation confirmed significant changes of selected acetylation sites including Ywhaz K3ac and SMRD2 K185ac. CONCLUSION Our findings suggest that multiple signaling cascades and acetylation events may contribute to disease progression, and these acetylation patterns may serve as a resource for future mechanistic and translational investigations.",
+      "authors": "Yajing Guo; Jing Wen; Jing‐Xia Liu; Yi-ning Gao; Xing-Wang Chen",
+      "journal": "World Journal of Gastroenterology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.3748/wjg.123358",
+        "openalex": "https://openalex.org/W7211968685",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.394Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.3748/wjg.123681": {
+      "doi": "10.3748/wjg.123681",
+      "normalized_doi": "10.3748/wjg.123681",
+      "normalized_title": "small extracellular vesicles as liquid biopsy targets and precision therapeutics for metabolic dysfunction associated steatotic liver disease",
+      "title": "Small extracellular vesicles as liquid biopsy targets and precision therapeutics for metabolic dysfunction-associated steatotic liver disease",
+      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) affects over one-third of the global population, yet robust molecular biomarkers for early disease activity and treatment monitoring remain limited. Small extracellular vesicles (sEVs) carry nucleic acids, proteins, and lipids that reflect disease-associated intercellular signaling and are being investigated as liquid-biopsy analytes and therapeutic platforms. Candidate sEV miRNAs, proteins, and lipid signatures have shown potential for disease characterization, but evidence derives mainly from small, heterogeneous cohorts with limited external validation. No sEV-based assay is established for routine MASLD diagnosis, staging, or treatment monitoring. Mesenchymal stem cell-derived sEVs and engineered sEV platforms have shown therapeutic potential in preclinical MASLD-related models through modulation of inflammation, oxidative stress, lipid metabolism, and targeted cargo delivery, although some engineering strategies remain supported primarily by non-MASLD proof-of-concept evidence. Key barriers to translation include heterogeneity in extracellular vesicle isolation and characterization, lipoprotein co-isolation, prospective multicenter validation, and, for therapeutic products, manufacturing consistency, biodistribution, dosing, and safety. This narrative review integrates diagnostic and therapeutic evidence within an evidence-classified translational framework.",
+      "authors": "Lingling Ding; Han Liu; Yang Yu; Xue-Chao Liu; Shu-Qin Zhang; Hui Qian; Donglin Hao",
+      "journal": "World Journal of Gastroenterology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.3748/wjg.123681",
+        "openalex": "https://openalex.org/W7220938372",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.396Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.22409/qhxey131": {
+      "doi": "10.22409/qhxey131",
+      "normalized_doi": "10.22409/qhxey131",
+      "normalized_title": "pol mero peek como alternativa na reten o intrarradicular uma revis o integrativa de literatura",
+      "title": "POLÍMERO PEEK COMO ALTERNATIVA NA RETENÇÃO INTRARRADICULAR: UMA REVISÃO INTEGRATIVA DE LITERATURA",
+      "abstract": "The search for materials with improved biomechanical and aesthetic performance for intraradicular retainers has driven the investigation of high-performance polymers, such as polyetheretherketone (PEEK). This study aimed to evaluate the clinical feasibility of PEEK as an intraradicular post, comparing its mechanical, adhesive, and aesthetic properties with those of fiberglass posts. An integrative literature review with a qualitative approach was conducted, based on the PICO model criteria and adapted guidelines from the PRISMA protocol. The search was carried out in the PubMed, SciELO, and Google Scholar databases, using MeSH descriptors related to dental posts, biomechanical analysis, and restorative materials, including publications from 2013 to February 2025. A total of 25 articles addressing the use of PEEK in comparison to fiberglass posts were included. The data demonstrate that PEEK exhibits an elastic modulus similar to that of dentin, promoting more favorable stress distribution during mastication and resulting in potentially more reparable fractures. However, limitations remain regarding its adhesion to resin cements and aesthetic mimicry. It is concluded that, although PEEK shows promise as an alternative to conventional intraradicular retainers, further clinical studies are necessary to validate its application in diverse clinical scenarios. Keywords: Tooth fractures; Dental post; Polymers; PEEK; Restorative dentistry.",
+      "authors": "Gabriela Silva Generoso; David Sampaio Moreira; Alexandra Amorim Helfenstein; Giselle Maria Marchi",
+      "journal": "Revista Fluminense de Odontologia",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.22409/qhxey131",
+        "openalex": "https://openalex.org/W7165871920",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.397Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6ey00063k": {
+      "doi": "10.1039/d6ey00063k",
+      "normalized_doi": "10.1039/d6ey00063k",
+      "normalized_title": "a critical review of the current stage and future of catalysis in amine based post combustion co 2 capture",
+      "title": "A critical review of the current stage and future of catalysis in amine-based post-combustion CO 2 capture",
+      "abstract": "Catalytic amine-based CO 2 capture can enhance absorption and regeneration kinetics, but translating lab-scale performance into process-level savings remains challenging.",
+      "authors": "Cheng Zhou; Wenyuan Huang; Bert Lagrain; Walter Vermeiren; Bert F. Sels",
+      "journal": "EES Catalysis",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6ey00063k",
+        "openalex": "https://openalex.org/W7202178603",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.398Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.59717/j.xinn-life.2026.100294": {
+      "doi": "10.59717/j.xinn-life.2026.100294",
+      "normalized_doi": "10.59717/j.xinn-life.2026.100294",
+      "normalized_title": "rewilding gut microbiomes of livestock evidence approaches and prospects for sustainable animal husbandry",
+      "title": "Rewilding gut microbiomes of livestock: Evidence, approaches, and prospects for sustainable animal husbandry",
+      "abstract": "Domestication and industrial breeding have delivered major productivity gains but cost livestock a significant portion of their ancestral gut microbiota. This depletion is linked to reduced digestive efficiency, weaker disease resistance, and compromised metabolic health. A parallel insight from crop science—that “rewilding” microbiomes with ancestral resources restores stress tolerance and yield—now raises a corresponding possibility for animal agriculture. Here we review gut microbiota rewilding in livestock. We synthesize cross-species evidence of domestication-associated microbial loss and its functional consequences, then examine two complementary pathways: naturally occurring rewilding (the yak–pika system) and technologically mediated rewilding (fecal microbiota transplantation, synthetic communities, encapsulation, host gene editing). We analyze ecological and biosafety risks, discuss mitigation strategies, and propose four research directions—cross-species microbial integration, climate-adapted synthetic communities, nature-based solutions, and spatiotemporal host–microbe mapping—to move rewilding from concept toward safe, scalable application. Substantial research is still required to validate efficacy across species and production systems. If risks are rigorously managed, gut microbiota rewilding offers an evolution-informed path with the potential to support more sustainable animal production.",
+      "authors": "Chunhui Zhang; Xinquan Zhao",
+      "journal": "The Innovation Life",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.59717/j.xinn-life.2026.100294",
+        "openalex": "https://openalex.org/W7207877596",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.399Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.59717/j.tii.2027.100078": {
+      "doi": "10.59717/j.tii.2027.100078",
+      "normalized_doi": "10.59717/j.tii.2027.100078",
+      "normalized_title": "digital twins in medicine future horizons",
+      "title": "Digital twins in medicine: Future horizons",
+      "abstract": "Virtual patients have advanced from proof-of-concept to pragmatic tools in precision medicine, yet their role must be recalibrated. This Perspective argues that virtual patients should function not as substitutes for human participants, but as ethically governed auxiliary systems for addressing data scarcity, high-dimensional multi-omics complexity, and clinical trial constraints. Their value lies less in statistical mimicry than in mechanistically interpretable links between interventions and physiological responses. This requires hybrid architectures that integrate biological knowledge, pathway logic, PK/PD principles, and adaptive learning. A major bottleneck remains validation: retrospective consistency is insufficient, and prospective testing against independent real-world cohorts with pre-specified endpoints and equivalence margins is needed. Virtual patients’ highest near-term utility resides in pre-trial simulation—optimizing dosing, refining stratification, and mitigating late-stage failure risks—not in supplanting phase III RCTs. Ultimately, virtual patients should work symbiotically with empirical studies, exploring counterfactuals in silico while reserving definitive validation for real-world evidence.",
+      "authors": "Mengbi SHEN; Shiyu Du; Jian He",
+      "journal": "The Innovation Informatics",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.59717/j.tii.2027.100078",
+        "openalex": "https://openalex.org/W7213178437",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.400Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.61838/iki.402": {
+      "doi": "10.61838/iki.402",
+      "normalized_doi": "10.61838/iki.402",
+      "normalized_title": "an examination of verse 179 of surah al a raf concerning the epistemic factors in the emergence of human moral deviations with reference to the exegeses of allameh tabataba i and fakhr al razi",
+      "title": "An Examination of Verse 179 of Surah al-A‘raf Concerning the Epistemic Factors in the Emergence of Human Moral Deviations with Reference to the Exegeses of Allameh Tabataba’i and Fakhr al-Razi",
+      "abstract": "The human being is a dual-dimensional entity who encounters both the material world and the realm of immaterial realities, and moral deviations constitute one of the principal obstacles on the path toward felicity. Such deviations divert the human being from the ultimate purpose of life and diminish the station of divine vicegerency. Therefore, identifying the causes of moral deviation and the means of remedying them is essential for preventing such deviations. The present study examines the epistemic factors underlying the emergence of moral deviations on the basis of Verse 179 of Surah al-A‘raf, with particular attention to the exegetical perspectives of Allameh Tabataba’i and Fakhr al-Razi, as well as those of other Qur’anic commentators. Allameh Tabataba’i regards neglect of human truths, deception by Satan, and the absence of sound rational reflection as the principal epistemic causes of moral deviation and emphasizes the necessity of attentiveness to divine realities. Fakhr al-Razi, for his part, identifies four primary factors: heedlessness of truths, divine retribution, the teleology of creation, and order in divine action. Employing a descriptive–analytical method, the present research investigates these factors and their effects on human moral deviation and underscores the critical role of recognizing divine truths in preventing such deviations.",
+      "authors": "Azam Abolfathi; Seyed Hamid Hosseini; Hadi Shafiei Nategh",
+      "journal": "Islamic Knowledge and Insight",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.61838/iki.402",
+        "openalex": "https://openalex.org/W7222577264",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.401Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6pm00285d": {
+      "doi": "10.1039/d6pm00285d",
+      "normalized_doi": "10.1039/d6pm00285d",
+      "normalized_title": "zein hybrid invasomal sponges as a platform for drug repurposing from migraine to cancer treatment formulation optimization in vitro and in vivo studies",
+      "title": "Zein-hybrid invasomal sponges as a platform for drug repurposing from migraine to cancer treatment: formulation, optimization, in vitro and in vivo studies",
+      "abstract": "A zein-hybridized invasomal nanosponge was developed for oral delivery of zolmitriptan to attenuate colorectal cancer, inducing tumor suppression through simultaneous activation of apoptosis and ferroptosis signaling pathways.",
+      "authors": "Radwa M. A. Abd-Elal; Rofida Albash; Hala N. ElShagea; Diaa Ragab; Shaimaa G. Ibrahim; Asmaa Hassan Abd-El-Hamid; Mira Magdy William; Noha F. Hassan",
+      "journal": "RSC Pharmaceutics",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6pm00285d",
+        "openalex": "https://openalex.org/W7223886948",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.402Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.35870/emt.v11i1.8384": {
+      "doi": "10.35870/emt.v11i1.8384",
+      "normalized_doi": "10.35870/emt.v11i1.8384",
+      "normalized_title": "akuntabilitas pengelolaan dana desa dalam perspektif akuntansi pertanggungjawaban studi kasus pada pemerintahan desa bangunjaya kecamatan panawangan kabupaten ciamis",
+      "title": "Akuntabilitas Pengelolaan Dana Desa dalam Perspektif Akuntansi Pertanggungjawaban: Studi Kasus pada Pemerintahan Desa Bangunjaya, Kecamatan Panawangan, Kabupaten Ciamis",
+      "abstract": "This study investigates the implementation of Responsibility Accounting in the accountability of village fund management in Bangunjaya Village, Panawangan District, Ciamis Regency. Using a qualitative approach with an exploratory case study design, data were collected through interviews, observations, and document analysis involving nine informants, including village officials, the Village Consultative Body (BPD), and community members. Data analysis followed the Miles, Huberman, and Saldaña model, focusing on data condensation, presentation, and verification. Results show that the accountability mechanism has been established through task division, planning, implementation, bookkeeping, and reporting in accordance with organizational structure and regulations. However, its focus remains on administrative compliance rather than utilizing accountability information for control and performance evaluation. Responsibility to government is more structured than transparency to the community, revealing a gap known as decoupling. Factors supporting implementation include regulation and coordination, while barriers involve regulatory dynamics, limited capacity, transparency, and participation. The study highlights the importance of strengthening Responsibility Accounting as a control and evaluation mechanism beyond mere administrative reporting.",
+      "authors": "Astri Oktaviani Oktaviani; Endang Ruhiyat",
+      "journal": "Jurnal EMT KITA",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.35870/emt.v11i1.8384",
+        "openalex": "https://openalex.org/W7225062737",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.404Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5530/phrev.20270006": {
+      "doi": "10.5530/phrev.20270006",
+      "normalized_doi": "10.5530/phrev.20270006",
+      "normalized_title": "dietary isoflavonoids and brain tumors unlocking neuroprotective potential molecular mechanisms and novel therapeutic avenues in neuro oncology",
+      "title": "Dietary Isoflavonoids and Brain Tumors: Unlocking Neuroprotective Potential, Molecular Mechanisms, and Novel Therapeutic Avenues in Neuro-Oncology",
+      "abstract": "Brain tumours, particularly Glioblastoma (GBM), remain among the most aggressive malignancies because of profound molecular heterogeneity, Blood-Brain Barrier (BBB)-restricted drug delivery, therapeutic resistance, and an immunosuppressive tumour microenvironment. Naturally occurring dietary isoflavonoids, including genistein, daidzein, biochanin A, formononetin, glycitein, and the metabolite equol, have emerged as promising multitarget phytochemicals with potential applications in neuro-oncology. This review comprehensively summarises current evidence regarding the molecular mechanisms, pharmacokinetic characteristics, preclinical efficacy, translational advances, and emerging therapeutic applications of dietary isoflavonoids in brain tumour prevention and treatment, with particular emphasis on glioblastoma. A narrative literature review was conducted using PubMed, Scopus, Embase, and Web of Science to identify English-language studies published between 2000 and 2025. Experimental investigations, clinical studies, systematic reviews, and relevant regulatory reports were critically evaluated. Evidence was synthesised to examine BBB transport, epigenetic regulation, oxidative stress modulation, apoptosis, angiogenesis, immune remodeling, anti-invasive mechanisms, nanotechnology-based drug delivery, and combination therapeutic strategies. Accumulating evidence demonstrates that dietary isoflavonoids regulate multiple oncogenic pathways by inhibiting DNA methyltransferases, suppressing PI3K/Akt, NF-κB, STAT3, and VEGF signalling, promoting mitochondrial apoptosis, reversing epithelial-mesenchymal transition, reducing matrix metalloproteinase activity, and enhancing antitumor immune responses through macrophage polarisation and PD-L1 modulation. Nanocarrier formulations substantially improve BBB penetration, bioavailability, and therapeutic efficacy while enhancing sensitivity to temozolomide and radiotherapy. Nevertheless, clinical translation remains constrained by metabolic variability, limited oral bioavailability, gut microbiota-dependent equol production, and sex-related pharmacokinetic differences. Dietary isoflavonoids represent promising multitarget adjunctive agents for precision neuro-oncology by simultaneously targeting tumour cells, the BBB, and the tumour microenvironment. Future well-designed clinical trials integrating biomarker-guided patient selection, nanomedicine platforms, microbiome-based interventions, and personalized pharmacokinetic optimisation are essential to establish their clinical value in brain tumour management.",
+      "authors": "Mohsen Akbaribazm",
+      "journal": "Pharmacognosy Reviews/Bioinformatics Trends/Pharmacognosy review",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5530/phrev.20270006",
+        "openalex": "https://openalex.org/W7225299569",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.405Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1590/1984-92302025v34n0001en": {
+      "doi": "10.1590/1984-92302025v34n0001en",
+      "normalized_doi": "10.1590/1984-92302025v34n0001en",
+      "normalized_title": "then it s every person for themselves and god for us all a study of affective practices in the production of classroom spaces in a graduate program in administration ppga",
+      "title": "“Then It's Every Person for Themselves and God for Us All\": A Study of Affective Practices in the Production of Classroom Spaces in a Graduate Program in Administration (PPGA)",
+      "abstract": "This article discusses the organizing of affective practices in the production of classroom spaces within a Brazilian Graduate Program in Administration. Grounded in Practice Based Studies (PBS), we draw on the contributions of Bourdieu, Schatzki, and Certeau to understand how affective practices are materialized and organized in the everyday work of faculty members. Methodologically, we conducted a qualitative study based on participant observation and semi structured interviews with faculty members teaching different courses. The data were analyzed using thematic content analysis, with categories defined inductively during the analytical process. The findings highlight both the constraints and the possibilities of affective practices in shaping classroom spaces within the Graduate Program in Administration investigated. The study offers three main contributions: (a) it demonstrates the potential of Practice Based Studies to uncover the practices involved in the production of classroom spaces in graduate education in Administration; (b) it reveals the different forms of resistance articulated through affective teaching practices; and (c) it discusses the implications of these practices for graduate education and for the scientific field of Administration.",
+      "authors": "Filipe Cabacine Lopes Machado; Alfredo Rodrigues Leite da Silva; Bruno Ricardo Peixoto de Rezende",
+      "journal": "Organizações & Sociedade",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1590/1984-92302025v34n0001en",
+        "openalex": "https://openalex.org/W7225619940",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.406Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.59717/j.xinn-nutri.2026.100049": {
+      "doi": "10.59717/j.xinn-nutri.2026.100049",
+      "normalized_doi": "10.59717/j.xinn-nutri.2026.100049",
+      "normalized_title": "caloric restriction safeguards genome stability in a tissue and region specific manner",
+      "title": "Caloric restriction safeguards genome stability in a tissue- and region-specific manner",
+      "abstract": null,
+      "authors": "Siyao Wang; Jiongming Lu",
+      "journal": "The Innovation Nutrition",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.59717/j.xinn-nutri.2026.100049",
+        "openalex": "https://openalex.org/W7237347404",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.407Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.37446/corbio/rsa/4.1.2026.18-26": {
+      "doi": "10.37446/corbio/rsa/4.1.2026.18-26",
+      "normalized_doi": "10.37446/corbio/rsa/4.1.2026.18-26",
+      "normalized_title": "a comparative approach to the effects of aqueous leaf and root extracts of moringa oleifera on selected biochemical haematological and gut microbiota parameters of alloxan induced diabetic wistar rats",
+      "title": "A Comparative approach to the effects of aqueous leaf and root extracts of Moringa oleifera on selected biochemical, haematological, and gut microbiota parameters of alloxan-induced diabetic Wistar rats",
+      "abstract": "Background: Diabetes mellitus is one of the metabolic diseases known all over the world. This syndrome features symptoms like hyperglycaemia, oxidative stress, and associated organ dysfunctions. Moringa oleifera is a commonly known medicinal plant explored by many for its healing activities. This study seeks to find out the comparative effects of the aqueous root and leaf extracts of M. oleifera on some biochemical, haematological, and gut microbiota parameters in alloxan-induced diabetic Wistar rats. Methods: About thirty-six (36) adult Wistar rats were used in the study. These rats were randomly divided into six (6) groups, viz the normal control, diabetic control, diabetic treated with leaf extract, diabetic treated with root extract, diabetic treated with both leaf and root extracts, and diabetic treated with metformin, the standard drug. 150 mg/kg body weight of alloxan monohydrate was intraperitoneally given to the rats to induce diabetes. The experimental rats were exposed to treatments orally for 21 days. The study adopted standard methods for the estimation of the biochemical and haematological parameters, including fasting blood glucose, lipid profile, liver enzyme activities. Faecal sampling and culture-based methods were used to estimate the gut microbiota composition. Results: The results of the study show that both the extracts from the leaves and roots of M. oleifera lowered blood glucose levels and lipid profile status at p < 0.05 level of significance. Similarly, the haematological and antioxidant parameters were normalised compared with diabetic controls, with the leaf extract exhibiting moderately higher potency. The results of the gut microbiota analysis showed that both the leaf and root extracts of M. oleifera exerted the modulation of bacterial diversity, reduction of pathogenic taxa and enrichment of beneficial commensals, with the combined extract showing synergistic effects. Conclusion: The findings revealed that the leaf and root extracts of M. oleifera exert potent blood-sugar lowering and microbiota-modulating effects, hence support their use as a complementary therapeutic agent for the management of diabetes mellitus.",
+      "authors": "Austin Achinike Okwelle; Gogo James Owo; Enyohwo Dennis Kpomah",
+      "journal": "Cornous Biology",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.37446/corbio/rsa/4.1.2026.18-26",
+        "openalex": "https://openalex.org/W7166454723",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.408Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.55636/ppid06040023": {
+      "doi": "10.55636/ppid06040023",
+      "normalized_doi": "10.55636/ppid06040023",
+      "normalized_title": "acute q fever hepatitis mimicking autoimmune hepatitis",
+      "title": "Acute Q Fever Hepatitis Mimicking Autoimmune Hepatitis",
+      "abstract": "A 44-year-old previously healthy man presented with 17 days of high-grade fevers, chills, night sweats, nausea, dark urine, and progressive jaundice after returning from a 2-week trip to Mexico during which he had eaten unpasteurized goat cheese daily and had contact with goats, horses, and dogs. Evaluation revealed mixed cholestatic and hepatocellular liver injury, splenomegaly, and significantly elevated inflammatory markers, with negative blood cultures and negative Brucella serologies. Strongly positive antinuclear, anti-smooth muscle, and antimitochondrial antibodies, together with a liver biopsy initially interpreted as autoimmune hepatitis, suggested an autoimmune process. Q fever serologies obtained during the diagnostic workup showed phase II IgM and IgG titers of 1:512, and pathology review demonstrated granulomatous hepatitis compatible with Q fever. Convalescent serology at 6 weeks confirmed phase I seroconversion. The patient was diagnosed with acute Q fever complicated by Q fever hepatitis and was treated with doxycycline-based therapy. Granulomatous hepatitis with prominent autoantibodies should prompt exposure history and phase-specific serologies before the findings are attributed to autoimmune disease.",
+      "authors": "Martin Phillips",
+      "journal": "Private Practice Infectious Disease",
+      "year": 2026,
+      "ids": {
+        "crossref": "10.55636/ppid06040023",
+        "openalex": "https://openalex.org/W7225348315",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.410Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.61440/jidt.2026.v4.93": {
+      "doi": "10.61440/jidt.2026.v4.93",
+      "normalized_doi": "10.61440/jidt.2026.v4.93",
+      "normalized_title": "metabolic reprogramming and tumor microenvironment emerging mechanisms of cancer development and therapeutic resistance",
+      "title": "Metabolic Reprogramming and Tumor Microenvironment: Emerging Mechanisms of Cancer Development and Therapeutic Resistance",
+      "abstract": "Cancer progression is driven by complex interactions between metabolic reprogramming, mitochondrial dysfunction, and the tumor microenvironment (TME). Cancer cells undergo profound metabolic adaptations that enable them to sustain rapid proliferation, maintain redox balance, and survive under conditions of hypoxia, nutrient deprivation, and cellular stress. Although aerobic glycolysis is a recognized feature of many tumors, mitochondrial oxidative phosphorylation (OXPHOS) remains essential in numerous cancer types, contributing to ATP production, biosynthetic pathways, and metabolic flexibility. These complementary energy-generating mechanisms allow malignant cells to adapt to changing microenvironmental conditions and maintain tumor growth.The tumor microenvironment further shapes cancer metabolism through interactions among malignant cells, cancer-associated fibroblasts, immune cells, endothelial cells, and extracellular matrix components. Hypoxia-inducible signaling, nutrient competition, lactate accumulation, and altered lipid and amino acid metabolism can promote angiogenesis, immune evasion, invasion, and metastatic dissemination. In addition, metabolic communication between tumor cells and surrounding stromal cells can influence mitochondrial activity, inflammatory signaling, and resistance to anticancer treatments. These interactions create a dynamic ecosystem in which metabolic adaptation and microenvironmental signaling reinforce tumor survival and progression. Mitochondrial reactive oxygen species (ROS) and redox-regulatory pathways contribute to this process by acting as signaling mediators that influence genomic stability, cellular proliferation, apoptosis, and therapeutic responses. Cancer cells may also modify mitochondrial dynamics, mitophagy, and antioxidant defenses to preserve cellular fitness under stress. Meanwhile, metabolic alterations within the TME can impair antitumor immune responses and support the persistence of treatment-resistant cancer cell populations. Understanding the relationship between mitochondrial function, metabolic plasticity, and microenvironmental regulation is therefore essential for identifying the mechanisms underlying cancer progression and therapeutic resistance.Emerging technologies, including single-cell transcriptomics, spatial multi-omics, metabolomics, and advanced mitochondrial profiling, provide opportunities to characterize metabolic heterogeneity across tumor regions and cellular populations. Integrating these approaches can reveal how specific metabolic states are associated with tumor evolution, immune suppression, metastatic potential, and treatment response. Ultimately, identifying the metabolic dependencies and signaling pathways that connect cancer cells with their microenvironment may support the development of targeted therapeutic strategies, improve patient stratification, and provide new opportunities to overcome resistance to conventional cancer treatments.",
+      "authors": "Alya Amer Rahi; Mohammed Ejresh; Sama M Ejresh",
+      "journal": null,
+      "year": 2026,
+      "ids": {
+        "crossref": "10.61440/jidt.2026.v4.93",
+        "openalex": "https://openalex.org/W7225663080",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.411Z",
+      "first_run": "RUN:202611231157:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.jmsy.2026.11.006": {
+      "doi": "10.1016/j.jmsy.2026.11.006",
+      "normalized_doi": "10.1016/j.jmsy.2026.11.006",
+      "normalized_title": "ant colony optimization metaheuristic for reactive disassembly process planning",
+      "title": "Ant colony optimization metaheuristic for reactive disassembly process planning",
+      "abstract": null,
+      "authors": "Lasse Streibel; Finn-Augustin Brunnenkant; Jannik Stoever; Nora Reinbold; Julian Stang; German Bluvstein; Christina Reuter",
+      "journal": "Journal of Manufacturing Systems",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.jmsy.2026.11.006",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.913Z",
+      "first_run": "RUN:202611231157:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.pestbp.2026.107430": {
+      "doi": "10.1016/j.pestbp.2026.107430",
+      "normalized_doi": "10.1016/j.pestbp.2026.107430",
+      "normalized_title": "molecular strategies against the red imported fire ant interaction of host fungus and the underexplored microbiome for next generation biocontrol",
+      "title": "Molecular strategies against the red imported fire ant: interaction of host, fungus, and the underexplored microbiome for next-generation biocontrol",
+      "abstract": null,
+      "authors": "Muhammad Zaryab Khalid; Adan Ateeque; Muhammad Arbab Khalid; Abdul Basit; Tijjani Mustapha; Huatao Tang; Lu Peng; Youming Hou",
+      "journal": "Pesticide Biochemistry and Physiology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.pestbp.2026.107430",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-23T11:57:28.914Z",
+      "first_run": "RUN:202611231157:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
