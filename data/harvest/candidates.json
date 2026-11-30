@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T11:57:28.561Z",
+  "generated": "2026-11-30T13:06:28.760Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -8530,6 +8530,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.seppur.2026.140944"
         }
       ]
     },
@@ -8560,6 +8565,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.64488/kwmij.v2i2.63"
         }
       ]
     },
@@ -8590,6 +8600,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.66224/hjcmed.1.1.9"
         }
       ]
     },
@@ -8620,6 +8635,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.3301/rol.2026.37"
         }
       ]
     },
@@ -8650,6 +8670,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.24200/jonus.vol12iss1pp20-36"
         }
       ]
     },
@@ -8680,6 +8705,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.3748/wjg.123590"
         }
       ]
     },
@@ -8710,6 +8740,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.3748/wjg.123358"
         }
       ]
     },
@@ -8740,6 +8775,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.3748/wjg.123681"
         }
       ]
     },
@@ -8770,6 +8810,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.22409/qhxey131"
         }
       ]
     },
@@ -8800,6 +8845,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1039/d6ey00063k"
         }
       ]
     },
@@ -8830,6 +8880,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.59717/j.xinn-life.2026.100294"
         }
       ]
     },
@@ -8860,6 +8915,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.59717/j.tii.2027.100078"
         }
       ]
     },
@@ -8890,6 +8950,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.61838/iki.402"
         }
       ]
     },
@@ -8920,6 +8985,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1039/d6pm00285d"
         }
       ]
     },
@@ -8950,6 +9020,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.35870/emt.v11i1.8384"
         }
       ]
     },
@@ -8980,6 +9055,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.5530/phrev.20270006"
         }
       ]
     },
@@ -9010,6 +9090,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1590/1984-92302025v34n0001en"
         }
       ]
     },
@@ -9040,6 +9125,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.59717/j.xinn-nutri.2026.100049"
         }
       ]
     },
@@ -9070,6 +9160,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.37446/corbio/rsa/4.1.2026.18-26"
         }
       ]
     },
@@ -9100,6 +9195,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.55636/ppid06040023"
         }
       ]
     },
@@ -9160,6 +9260,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.jmsy.2026.11.006"
         }
       ]
     },
@@ -9183,6 +9288,221 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-11-23T11:57:28.914Z",
       "first_run": "RUN:202611231157:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.ipm.2026.105301": {
+      "doi": "10.1016/j.ipm.2026.105301",
+      "normalized_doi": "10.1016/j.ipm.2026.105301",
+      "normalized_title": "style mimicry is not sycophancy except when it is bidirectional behavioral coupling between language style matching and sycophancy in llms",
+      "title": "Style mimicry is not sycophancy — Except when it is: Bidirectional behavioral coupling between Language Style Matching and sycophancy in LLMs",
+      "abstract": null,
+      "authors": "Zijian Liu; Michita Imai",
+      "journal": "Information Processing &amp; Management",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ipm.2026.105301",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:27.167Z",
+      "first_run": "RUN:202611301306:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ipm.2026.105301"
+        }
+      ]
+    },
+    "10.1016/j.ica.2026.123535": {
+      "doi": "10.1016/j.ica.2026.123535",
+      "normalized_doi": "10.1016/j.ica.2026.123535",
+      "normalized_title": "a hydroxybenzylidene thiosemicarbazone copper ii platform for catecholase mimetic catalysis structural kinetic antioxidant and docking studies",
+      "title": "A hydroxybenzylidene thiosemicarbazone–copper(II) platform for catecholase-mimetic catalysis: structural, kinetic, antioxidant, and docking studies",
+      "abstract": null,
+      "authors": "Imene Belfilali; Thierry Roisnel",
+      "journal": "Inorganica Chimica Acta",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ica.2026.123535",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:27.170Z",
+      "first_run": "RUN:202611301306:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6lf00312e": {
+      "doi": "10.1039/d6lf00312e",
+      "normalized_doi": "10.1039/d6lf00312e",
+      "normalized_title": "a modular bio hybrid skin model for optical testing applications",
+      "title": "A modular bio-hybrid skin model for optical testing applications",
+      "abstract": "Bringing optical skin models to life, this modular approach combines tunable artificial epidermal layers with living keratinocytes to study cellular responses under controlled optical conditions.",
+      "authors": "Dardan Bajrami; Kongchang Wei; Fabrizio Spano; Nolan Agah; Mathias Bonmarin; René Michel Rossi",
+      "journal": "RSC Applied Interfaces",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6lf00312e",
+        "openalex": "https://openalex.org/W7171550197",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:28.612Z",
+      "first_run": "RUN:202611301306:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.ins.2026.124478": {
+      "doi": "10.1016/j.ins.2026.124478",
+      "normalized_doi": "10.1016/j.ins.2026.124478",
+      "normalized_title": "dqn guided ant colony optimization for precise image edge detection",
+      "title": "DQN-guided ant colony optimization for precise image edge detection",
+      "abstract": null,
+      "authors": "Mostafa Abbasian; Vahid Mehrdad; Mohammad Bagher Dowlatshahi",
+      "journal": "Information Sciences",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ins.2026.124478",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:30.148Z",
+      "first_run": "RUN:202611301306:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.compag.2026.112629": {
+      "doi": "10.1016/j.compag.2026.112629",
+      "normalized_doi": "10.1016/j.compag.2026.112629",
+      "normalized_title": "an asymmetric hypergraph prototype mamba network for rice mapping in fragmented landscapes",
+      "title": "An asymmetric hypergraph-prototype Mamba network for rice mapping in fragmented landscapes",
+      "abstract": null,
+      "authors": "Heping Li; Yucheng Pan; Zhangle Liu; Sajid Hussain; Bin Pan",
+      "journal": "Computers and Electronics in Agriculture",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.compag.2026.112629",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:30.150Z",
+      "first_run": "RUN:202611301306:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.asoc.2026.116883": {
+      "doi": "10.1016/j.asoc.2026.116883",
+      "normalized_doi": "10.1016/j.asoc.2026.116883",
+      "normalized_title": "lightly robust solutions for multi objective generalized consistent vehicle routing problem by means of multi indicator based ant colony optimization",
+      "title": "Lightly robust solutions for multi-objective generalized consistent vehicle routing problem by means of multi-indicator-based ant colony optimization",
+      "abstract": null,
+      "authors": "Rodrigo Fernando Velázquez Cruz; Carlos Ignacio Hernández Castellanos",
+      "journal": "Applied Soft Computing",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.asoc.2026.116883",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:30.152Z",
+      "first_run": "RUN:202611301306:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.sajb.2026.11.037": {
+      "doi": "10.1016/j.sajb.2026.11.037",
+      "normalized_doi": "10.1016/j.sajb.2026.11.037",
+      "normalized_title": "genome wide identification and expression analysis of ant family genes in quercus mongolica during organ development seed germination and callus induction",
+      "title": "Genome-wide identification and expression analysis of ANT family genes in Quercus mongolica during organ development, seed germination, and callus induction",
+      "abstract": null,
+      "authors": "Tao Li; Ying Wang; Xinyu Tong; Jingyi Liu; Yutao Wang; Chunping Liu; Lijie Zhang",
+      "journal": "South African Journal of Botany",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.sajb.2026.11.037",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-11-30T13:06:30.154Z",
+      "first_run": "RUN:202611301306:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
