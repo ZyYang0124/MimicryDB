@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T13:06:28.760Z",
+  "generated": "2026-12-07T12:51:06.359Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -9360,6 +9360,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ica.2026.123535"
         }
       ]
     },
@@ -9390,6 +9395,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1039/d6lf00312e"
         }
       ]
     },
@@ -9420,6 +9430,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ins.2026.124478"
         }
       ]
     },
@@ -9450,6 +9465,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.compag.2026.112629"
         }
       ]
     },
@@ -9480,6 +9500,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.asoc.2026.116883"
         }
       ]
     },
@@ -9503,6 +9528,345 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-11-30T13:06:30.154Z",
       "first_run": "RUN:202611301306:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.sajb.2026.11.037"
+        }
+      ]
+    },
+    "10.1016/j.ces.2026.125709": {
+      "doi": "10.1016/j.ces.2026.125709",
+      "normalized_doi": "10.1016/j.ces.2026.125709",
+      "normalized_title": "bioinspired enzyme mimetic coating based on ph switchable bi2moo6 ce mof complex for marine antibacterial and antifouling",
+      "title": "Bioinspired enzyme-mimetic coating based on pH-switchable Bi2MoO6/Ce-MOF complex for marine antibacterial and antifouling",
+      "abstract": null,
+      "authors": "Xueling Zhu; Chao Wang; Nan Wang; Ding Guo; Xinyu Tan; Rongrong Chen; Jizhou Duan",
+      "journal": "Chemical Engineering Science",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.ces.2026.125709",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.511Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.dyepig.2026.114411": {
+      "doi": "10.1016/j.dyepig.2026.114411",
+      "normalized_doi": "10.1016/j.dyepig.2026.114411",
+      "normalized_title": "polydopamine as a melanin mimetic colorant for biomimetic hair coloration molecular assembly interfacial interactions and colour performance",
+      "title": "Polydopamine as a melanin-mimetic colorant for biomimetic hair coloration: Molecular assembly, interfacial interactions and colour performance",
+      "abstract": null,
+      "authors": "Junyu Chen; Jinfeng Tian; Zhe Zhang; Xuanyi Yu; Xianling Yang; Lei Wang; Yuanhong Shang",
+      "journal": "Dyes and Pigments",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.dyepig.2026.114411",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.513Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.molstruc.2026.148268": {
+      "doi": "10.1016/j.molstruc.2026.148268",
+      "normalized_doi": "10.1016/j.molstruc.2026.148268",
+      "normalized_title": "a zntio3 supported vanadium iv schiff base catalyst for peroxidase mimetic oxidation synthesis characterization and td dft study",
+      "title": "A ZnTiO3 supported vanadium(IV) Schiff base catalyst for peroxidase-mimetic oxidation: Synthesis, characterization, and TD-DFT study",
+      "abstract": null,
+      "authors": "Rimpa Mondal; Rinku Ghanta; Shrabony Kar; Ennio Zangrando; Madhulata Shukla; Sneha Biswas; Tanmay Chattopadhyay",
+      "journal": "Journal of Molecular Structure",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.molstruc.2026.148268",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.515Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.bioadv.2026.215274": {
+      "doi": "10.1016/j.bioadv.2026.215274",
+      "normalized_doi": "10.1016/j.bioadv.2026.215274",
+      "normalized_title": "retraction notice to laminin mimetic angiogenic and collagen peptide hydrogel for enhance dermal wound healing biomater adv 158 2024 213761",
+      "title": "Retraction notice to “Laminin mimetic angiogenic and collagen peptide hydrogel for enhance dermal wound healing” [Biomater. Adv. 158 (2024) 213761]",
+      "abstract": null,
+      "authors": "Meenakshi Saklani; Chandan B. Jha; Anurag T.K. Baidya; Sweta Singh; Rajnish Kumar; Rashi Mathur; Anjani K. Tiwari; Raunak Varshney",
+      "journal": "Biomaterials Advances",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.bioadv.2026.215274",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.518Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.jheap.2026.100783": {
+      "doi": "10.1016/j.jheap.2026.100783",
+      "normalized_doi": "10.1016/j.jheap.2026.100783",
+      "normalized_title": "a dark matter masquerade degeneracies in black hole and accretion inference from x ray reflection measurements and prospects for compact dark matter halo constraints",
+      "title": "A dark matter masquerade: Degeneracies in black hole and accretion inference from X-ray reflection measurements and prospects for compact dark matter halo constraints",
+      "abstract": null,
+      "authors": "Leif Lui; Zijian Zhang (张子健); Alejandro Torres-Orjuela",
+      "journal": "Journal of High Energy Astrophysics",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.jheap.2026.100783",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.522Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.nantod.2026.103245": {
+      "doi": "10.1016/j.nantod.2026.103245",
+      "normalized_doi": "10.1016/j.nantod.2026.103245",
+      "normalized_title": "aptamer engineered artificial antigen presenting cells with adhesive mimicry potentiate the activation of t cells for cancer immunotherapy",
+      "title": "Aptamer-engineered artificial antigen-presenting cells with adhesive mimicry potentiate the activation of T cells for cancer immunotherapy",
+      "abstract": null,
+      "authors": "Cao Zhang; Fan Yang; Hui He; Zi Huang; Qianqian Zhang; Qiaoling Liu; Weihong Tan",
+      "journal": "Nano Today",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.nantod.2026.103245",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:04.524Z",
+      "first_run": "RUN:202612071250:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.nantod.2026.103245"
+        }
+      ]
+    },
+    "10.3748/wjg.126097": {
+      "doi": "10.3748/wjg.126097",
+      "normalized_doi": "10.3748/wjg.126097",
+      "normalized_title": "mechanisms and subcellular rewiring underlying the bidirectional structural remodeling of mitochondria associated endoplasmic reticulum membranes in liver diseases",
+      "title": "Mechanisms and subcellular rewiring underlying the bidirectional structural remodeling of mitochondria-associated endoplasmic reticulum membranes in liver diseases",
+      "abstract": "Mitochondria-associated endoplasmic reticulum membranes (MAMs) serve as subcellular signaling hubs that regulate hepatic metabolic homeostasis and cell fate. Across liver diseases, MAMs exhibit bidirectional structural remodeling, but the dominant pattern varies with disease context. In selected models, acute stress or early nutrient overload is associated with MAM over-coupling, mitochondrial Ca2+ overload, and cell injury. In other metabolic settings, prolonged stress can be accompanied by abnormal MAM dissociation, impaired inter-organelle lipid transfer, and bioenergetic dysfunction. These bidirectional pathological features highlight the limitations of unidirectional intervention strategies. Therefore, this review examines bidirectional structural remodeling of MAMs across liver diseases, including metabolic dysfunction-associated steatotic liver disease, acute liver injury, liver fibrosis, and hepatocellular carcinoma. Furthermore, we evaluate whether the available evidence supports state-directed uncoupling or re-coupling in specific liver disease contexts. By comparing concordant and conflicting findings across disease stages, cell types, and experimental models, this review clarifies where the bidirectional framework is supported and where the evidence remains insufficient.",
+      "authors": "Jun-Wei Shao; Qin Yang; Jian-Wei Shen; Fengtian Wu; Xie Zhang; Feng Xu; Tiantian Ge",
+      "journal": "World Journal of Gastroenterology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.3748/wjg.126097",
+        "openalex": "https://openalex.org/W7225783043",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:06.187Z",
+      "first_run": "RUN:202612071251:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.37275/amcr.v8i1.1016": {
+      "doi": "10.37275/amcr.v8i1.1016",
+      "normalized_doi": "10.37275/amcr.v8i1.1016",
+      "normalized_title": "two stage multi frequency ultrasonography for synchronous ipsilateral acute appendicitis and right ovarian mature cystic teratoma with bladder interface biometric reconciliation and fertility preserving bridging",
+      "title": "Two-Stage Multi-Frequency Ultrasonography for Synchronous Ipsilateral Acute Appendicitis and Right Ovarian Mature Cystic Teratoma with Bladder-Interface Biometric Reconciliation and Fertility-Preserving Bridging",
+      "abstract": "Background: Right lower quadrant pain in reproductive-age women is often misattributed because gastrointestinal, urological, and gynecological structures share visceral innervation. Synchronous ipsilateral acute appendicitis and ovarian mature cystic teratoma is rare and invites satisfaction-of-search error. Objective: To describe the diagnostic course of a woman with both conditions. Methods: This case report followed a 28-year-old nulliparous woman at Negara General Hospital, Bali, Indonesia (11–15 September 2026; ethics protocol 2026/0918; written consent obtained). Data comprised the Alvarado score, hematology, urinalysis, urine β-hCG, and two transabdominal ultrasound examinations (12.0 MHz linear; 4.0–5.0 MHz convex) read with International Ovarian Tumor Analysis and Ovarian-Adnexal Reporting and Data System criteria. Results: After 26 hours of right lower quadrant pain radiating to the back, with emesis and a fixed 8.0 × 8.0 cm pelvic mass, she was first triaged as urinary colic. Urine tests excluded infection and pregnancy; leukocytes were 13.25 × 10³/μL (neutrophils 72.0%; Alvarado 7/10). Stage-1 linear scanning showed acute appendicitis (1.20–1.29 cm, target sign), whereas the initial pelvic survey blended cyst and bladder contours (387.73 mL). Stage-2 bladder-filled scanning isolated a 9.75 × 6.17 × 7.08 cm (222.7 mL) right adnexal mass suspicious for mature cystic teratoma; the survey volume was 74.1% larger. The uterus (39.4 mL) and left ovary (15.4 mL) were normal. Intravenous ceftriaxone controlled symptoms within 72 hours, and she was referred for fertility-sparing surgery. Conclusion: Staged transabdominal ultrasonography identified appendicitis and an adnexal mass after an initial urological diagnosis; MRI and histology are pending, so both remain presumptive.",
+      "authors": "I Made Andika Adiguna; Nyoman Satya; G Yogena; Ida Ayu Putu Raga Diantari",
+      "journal": "Archives of The Medicine and Case Reports",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.37275/amcr.v8i1.1016",
+        "openalex": "https://openalex.org/W7242562050",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:06.191Z",
+      "first_run": "RUN:202612071251:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "no-doi:cosmic earliness and large world hypotheses": {
+      "doi": null,
+      "normalized_doi": null,
+      "normalized_title": "cosmic earliness and large world hypotheses",
+      "title": "Cosmic Earliness and Large-World Hypotheses",
+      "abstract": "On some cosmological models, we’re cosmically early: we arrived roughly 14 billion years after the Big Bang in a universe that will evidently remain conducive to the emergence of intelligent observers for trillions of years. Why are we so early? I’ll survey two broad classes of responses: large-world responses that turn on reality being much larger than on standard single-universe hypotheses and small-world responses that are compatible with the world being no larger than such hypotheses take it to be. One upshot will be that cosmic earliness suggests a diverse range of large-world explanations. In contrast, it turns out to be difficult to account for cosmic earliness while steering clear of large-world commitments. I conclude with some reflections on why our time of arrival seems thoroughly entangled with our world’s size.",
+      "authors": "Bradford Saad",
+      "journal": "PhilPapers (PhilPapers Foundation)",
+      "year": 2027,
+      "ids": {
+        "openalex": "https://openalex.org/W7115985015",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:06.195Z",
+      "first_run": "RUN:202612071251:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6lc00513f": {
+      "doi": "10.1039/d6lc00513f",
+      "normalized_doi": "10.1039/d6lc00513f",
+      "normalized_title": "a perfusable first generation endometrial microvascular model to study human spiral artery remodeling in pregnancy",
+      "title": "A perfusable first-generation endometrial microvascular model to study human spiral artery remodeling in pregnancy",
+      "abstract": "Invasive placental cells, extravillous trophoblasts (EVT), remodel maternal vasculature to meet metabolic needs of the growing fetus. Dysregulation of spiral artery remodeling (SAR) is a characteristic of preeclampsia (PE), a severe pregnancy-related condition. We developed a modular new approach methodology (NAM) of human endometrial-specific vascular networks in a polystyrene (PS) microfluidic chip to recapitulate the intricate endometrial vascular microenvironment to investigate SAR. We leveraged the self-assembly of human endometrial microvascular endothelial cells (HEMEC) and normal human lung fibroblasts (NHLF) to successfully develop patent endometrial vascular networks after 3 days of culture. Exogenous proangiogenic factors significantly improved vascular density while maintaining intrinsic endometrial vascular properties. Treatments of menstrual cycle phase-specific hormones differentially affected endometrial vascular density, diameter, permeability, and endogenous secretions of proangiogenic proteins. We evaluated integration potential of EVT cell lines HTR8/SVneo and JEG-3. We measured decreased barrier function and observed increased presence of apoptotic HEMECs after 3 days of tri-culture with JEG-3 cells, whereas HTR8/SVneo-induced apoptosis remained statistically unchanged across days 1 and 3 of integration. Moreover, we confirm HTR8/SVneo and JEG-3 cells differentially interact with HEMEC vasculature and the surrounding perivascular niche. These studies demonstrate the utility of our model to study endometrial vascularization and EVT remodeling.",
+      "authors": "Sebastian Naranjo; Madison Fletcher; Noo Li Jeon; Joyce Y Wong; Catherine M. Klapperich",
+      "journal": "Lab on a Chip",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6lc00513f",
+        "openalex": "https://openalex.org/W7215097372",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:06.197Z",
+      "first_run": "RUN:202612071251:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.prevetmed.2026.107089": {
+      "doi": "10.1016/j.prevetmed.2026.107089",
+      "normalized_doi": "10.1016/j.prevetmed.2026.107089",
+      "normalized_title": "the modification of a bayesian spatial regression model to account for hierarchical data structure with an illustrative example using veterinary insurance claims",
+      "title": "The modification of a Bayesian spatial regression model to account for hierarchical data structure with an illustrative example using veterinary insurance claims",
+      "abstract": null,
+      "authors": "D.A. Yang; C. Zhang; C. Wang; M. Li; R. Laven",
+      "journal": "Preventive Veterinary Medicine",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.prevetmed.2026.107089",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-07T12:51:08.736Z",
+      "first_run": "RUN:202612071251:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
