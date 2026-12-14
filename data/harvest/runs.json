@@ -629,7 +629,49 @@
       "records_error": 0,
       "status": "success",
       "error_log": []
+    },
+    {
+      "run_id": "RUN:202612141843:MIMICRY_GENERAL:cr",
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "started_at": "2026-12-14T18:43:48.190Z",
+      "finished_at": "2026-12-14T18:43:48.377Z",
+      "records_seen": 20,
+      "records_new": 4,
+      "records_duplicate": 16,
+      "records_error": 0,
+      "status": "success",
+      "error_log": []
+    },
+    {
+      "run_id": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "started_at": "2026-12-14T18:43:48.757Z",
+      "finished_at": "2026-12-14T18:43:49.429Z",
+      "records_seen": 20,
+      "records_new": 5,
+      "records_duplicate": 15,
+      "records_error": 0,
+      "status": "success",
+      "error_log": []
+    },
+    {
+      "run_id": "RUN:202612141843:ANT_MIMICRY:cr",
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "started_at": "2026-12-14T18:43:49.590Z",
+      "finished_at": "2026-12-14T18:43:49.697Z",
+      "records_seen": 20,
+      "records_new": 5,
+      "records_duplicate": 15,
+      "records_error": 0,
+      "status": "success",
+      "error_log": []
     }
   ],
-  "last_successful_sync": "2026-12-07T12:51:08.739Z"
+  "last_successful_sync": "2026-12-14T18:43:49.697Z"
 }

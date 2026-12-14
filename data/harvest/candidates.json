@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T12:51:06.359Z",
+  "generated": "2026-12-14T18:43:49.590Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -9570,6 +9570,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.ces.2026.125709"
         }
       ]
     },
@@ -9600,6 +9605,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.dyepig.2026.114411"
         }
       ]
     },
@@ -9630,6 +9640,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.molstruc.2026.148268"
         }
       ]
     },
@@ -9660,6 +9675,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.bioadv.2026.215274"
         }
       ]
     },
@@ -9690,6 +9710,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.jheap.2026.100783"
         }
       ]
     },
@@ -9755,6 +9780,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.3748/wjg.126097"
         }
       ]
     },
@@ -9785,6 +9815,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.37275/amcr.v8i1.1016"
         }
       ]
     },
@@ -9814,6 +9849,10 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "normalized_title",
+          "confidence": 0.9
         }
       ]
     },
@@ -9867,6 +9906,441 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-12-07T12:51:08.736Z",
       "first_run": "RUN:202612071251:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.prevetmed.2026.107089"
+        }
+      ]
+    },
+    "10.1016/j.bioactmat.2026.12.002": {
+      "doi": "10.1016/j.bioactmat.2026.12.002",
+      "normalized_doi": "10.1016/j.bioactmat.2026.12.002",
+      "normalized_title": "spinal cord mimetic agrin matrix remodeling enhances synaptogenesis and hypoxia resistance in ipsc derived neural organoids",
+      "title": "Spinal cord mimetic Agrin-matrix remodeling enhances synaptogenesis and hypoxia resistance in iPSC-derived neural organoids",
+      "abstract": null,
+      "authors": "Aini Chen; Qisong Su; Ruijun Xu; Rui Wang; Feiyang Lu; Jialiang Wei; Jinhai Xu; Hengxin Zhao; Qingshuai Wei; Huangmei Liao; Guanggeng Wu; Qing Ouyang; Xiang Zeng; Ying Ding; Biqin Lai; Yuanhuan Ma; Bin Jiang; Yaqiong Wang; Shuoji Zhu; Xin Li; Ping Zhu; Huanlei Huang; Yuan-shan Zeng; Ge Li",
+      "journal": "Bioactive Materials",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.bioactmat.2026.12.002",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:48.368Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.molstruc.2026.148342": {
+      "doi": "10.1016/j.molstruc.2026.148342",
+      "normalized_doi": "10.1016/j.molstruc.2026.148342",
+      "normalized_title": "a 2d lanthanide ndi mof with oxygen vacancies peroxidase mimetic activity and multicomponent biomolecular recognition",
+      "title": "A 2D lanthanide NDI-MOF with oxygen vacancies: Peroxidase-mimetic activity and multicomponent biomolecular recognition",
+      "abstract": null,
+      "authors": "Li Zhao; Guang Zeng; Yong Heng Xing; Feng Ying Bai; Yu Fei Wang; Yun Ling Liu",
+      "journal": "Journal of Molecular Structure",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.molstruc.2026.148342",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:48.370Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.adro.2026.102254": {
+      "doi": "10.1016/j.adro.2026.102254",
+      "normalized_doi": "10.1016/j.adro.2026.102254",
+      "normalized_title": "meningioma mimicry by neurosarcoidosis a case report",
+      "title": "Meningioma Mimicry by Neurosarcoidosis: A Case Report",
+      "abstract": null,
+      "authors": "Jennifer Cha; Toral Patel; Lindsay Horton; Hsienchang Chiu; Yan Peng; Jill B. De Vis",
+      "journal": "Advances in Radiation Oncology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.adro.2026.102254",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:48.372Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.adro.2026.102254"
+        }
+      ]
+    },
+    "10.1016/j.mtbio.2026.103893": {
+      "doi": "10.1016/j.mtbio.2026.103893",
+      "normalized_doi": "10.1016/j.mtbio.2026.103893",
+      "normalized_title": "molecular design of self assembling peptide nanofiber hydrogels for tissue engineering from extracellular matrix mimicry to advanced technology integration",
+      "title": "Molecular design of self-assembling peptide nanofiber hydrogels for tissue engineering: From extracellular matrix mimicry to advanced technology integration",
+      "abstract": null,
+      "authors": "Chuanmei Tang; Zheng Wang; Peixue Ling; Yumei Fan; Yexi Zhang; Rongxin Su; Wei Qi; Yuhe Shen; Hang Tie; Yuefei Wang",
+      "journal": "Materials Today Bio",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.mtbio.2026.103893",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:48.374Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.mtbio.2026.103893"
+        }
+      ]
+    },
+    "10.1042/bcj20260590": {
+      "doi": "10.1042/bcj20260590",
+      "normalized_doi": "10.1042/bcj20260590",
+      "normalized_title": "synthesis of noncanonical ptdinsp3 by streptomyces inositol phosphate kinase triggers cell death",
+      "title": "Synthesis of noncanonical PtdInsP3 by Streptomyces inositol phosphate kinase triggers cell death",
+      "abstract": "Phosphatidylinositol phosphates (PtdInsPs) and inositol phosphates (InsPs) are essential signalling molecules in eukaryotes. Although most bacteria lack the capacity to synthesise these metabolites, several species within the Streptomyces genus encode putative InsP kinases (IPKs) in their genomes. While inositol is commonly incorporated into aminoglycoside antibiotics produced by Streptomyces, the inositol ring is not known to undergo phosphorylation, suggesting that these bacterial IPKs may have alternative functions. In this study, we have determined the biochemical activities of two Streptomyces IPKs, which we have named SxIPK and SoIPK. Despite their sequence homology to eukaryotic IPK superfamily members, neither enzyme phosphorylates InsPs in vitro and in vivo. Surprisingly, expression of the Streptomyces SoIPK in yeast significantly altered the cellular PtdInsP profile, including the synthesis of a noncanonical, previously unappreciated, species of PtdInsP3. These changes disrupted membrane organelle morphology and identity, ultimately compromising plasma membrane integrity and causing yeast cell death. Expression of SoIPK in mammalian cells similarly reduced cell viability. Together, these findings suggest that Streptomyces species may exploit nonconventional IPKs, as effectors to manipulate membrane structures and phosphoinositide signalling in eukaryotes, to benefit bacterial growth and survival.",
+      "authors": "Adolfo Saiardi; Xue Bessie Su; Yue Zhang; Lorcan O'Kane; jingyi Wang; An-Li Andrea Ko; Esme Brown; Amina Mudhaffer; Jiarui Nicole Fu; Huanchen Wang; Henning Jacob Jessen; Christopher J. Stefan",
+      "journal": "Biochemical Journal",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1042/bcj20260590",
+        "openalex": "https://openalex.org/W7250266056",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.415Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5281/zenodo.25138132": {
+      "doi": "10.5281/zenodo.25138132",
+      "normalized_doi": "10.5281/zenodo.25138132",
+      "normalized_title": "kalabari songs replaced by igbo and yoruba songs implications for cultural identity and younger generations",
+      "title": "Kalabari Songs Replaced by Igbo and Yoruba Songs: Implications for Cultural Identity. And Younger Generations",
+      "abstract": "The increasing use of Igbo and Yoruba songs in Kalabari communities has implications for cultural identity, social memory, language and the cultural education of young people. Kalabari communities, mainly in Eastern Niger Delta Area of Rivers State, Nigeria, have a rich musical heritage, which includes songs, dances, drums, praise poetry, and other performances. The research is about the gradual loss of Kalabari traditional musical culture because Kalabari songs are now being replaced or displaced by Igbo and Yoruba music, and how this change may affect the identity, cultural knowledge, language, values, and traditions of Kalabari people. However, many social events now depend heavily on popular Igbo and Yoruba songs distributed through radio, television, churches, films, digital platforms, social media, and commercial entertainment. The article uses a qualitative, interpretive and literature based approach. The discussion draws on scholarship about culture, music, identity, and globalization. The increased use of Igbo and Yoruba songs isn't just about musical taste. This shift is linked to urbanization, inter-ethnic marriage, migration, and the dominance of Nigerian popular culture. This replacement can weaken cultural transmission between generations, reduce the visibility of Kalabari language, and disconnect young people from their local history. However, cultural interaction can also create new forms and opportunities for Kalabari musicians. The article argues for a balanced approach, one that welcomes cultural exchange and protects Kalabari musical expression. The article recommends documenting Kalabari music, music education in schools, digital archiving, and supporting local artists.",
+      "authors": "Francis Sokari Ibifuro",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5281/zenodo.25138132",
+        "openalex": "https://openalex.org/W7250708838",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.419Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.46773/4tt4a129": {
+      "doi": "10.46773/4tt4a129",
+      "normalized_doi": "10.46773/4tt4a129",
+      "normalized_title": "islamic ethics artificial intelligence and human dignity amid the misinformation era",
+      "title": "ISLAMIC ETHICS, ARTIFICIAL INTELLIGENCE, AND HUMAN DIGNITY AMID THE MISINFORMATION ERA",
+      "abstract": "The rapid development of artificial intelligence (AI) has intensified the production and circulation of misinformation, creating challenges not only for information accuracy but also for human agency, moral responsibility, and dignity. This study examines the ethical implications of AI-mediated misinformation and explores how Islamic ethical principles can contribute to a human-centered response in the misinformation era. The study employed an Integrative Literature Review (ILR) to synthesize relevant conceptual and empirical literature concerning artificial intelligence, misinformation, human dignity, moral agency, and Islamic ethics. The literature was analyzed thematically by identifying patterns, conceptual relationships, and convergences across the selected studies. The findings indicate that AI-mediated misinformation constitutes an epistemic and ethical challenge because it can disrupt truth assessment, influence human judgment, and complicate responsibility for information production and dissemination. The synthesis further identifies ṣidq, tabayyun, amānah, ʿadl, karāmah, and maṣlaḥah as interconnected Islamic ethical resources for addressing these challenges. The study proposes an Integrated Human-Centered Framework connecting epistemic verification, moral responsibility, human dignity, and responsible transformation. The framework positions Islamic ethics as a normative foundation for promoting responsible human engagement with AI while protecting dignity and social well-being.",
+      "authors": "Hisyam Achmad; Benny Prasetiya",
+      "journal": "Proceeding of International Conference on Islam and Humanities in the Modern Era",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.46773/4tt4a129",
+        "openalex": "https://openalex.org/W7250041592",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.423Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6cp03132c": {
+      "doi": "10.1039/d6cp03132c",
+      "normalized_doi": "10.1039/d6cp03132c",
+      "normalized_title": "evaporation of colloidal suspension droplets on slippery surfaces",
+      "title": "Evaporation of colloidal suspension droplets on slippery surfaces",
+      "abstract": "We report the evaporation dynamics and colloidal self-assembly when an aqueous suspension droplet of polystyrene (PS) colloids dispensed over a sticky slippery surface gradually evaporates. The sticky slippery surfaces are fabricated by spin coating silicone oil over a biomimetic replica of a rose petal on Sylgard 184. We report how the evaporation dynamics and the final assembly are influenced by the infusing oil layer thickness (hE). Strong pinning of the three-phase contact line (TPCL) without coffee ring formation is observed when hE is approximately double the feature height of the substrate patterns (hP), due to drainage of wetting ridge oil. In contrast, no pinning of the TPCL is observed when hE is an order higher than hP. We further report wrinkling at the droplet - encapsulating oil layer interface during evaporation, irrespective of hE and Ci (initial droplet concentration). At the droplet base, colloidal deposition in the form of individual islands around each micro pillar top is also observed over all LISS surfaces, except when hE ≫ hP, where onset of 'finger' patterns is observed. We also report the formation of transient multiple overlapping wetting ridges around the TPCL over different LISS surfaces (except when hE ≫ hP) due to hindered retraction of the contact line caused by the presence of the submerged substrate patterns. Finally, we show how the diameter of the final deposition decreases with increasing hE as pinning of the TPCL is enhanced with a decrease in hE.",
+      "authors": "Sumita Sahoo; Rabibrata Mukherjee",
+      "journal": "Physical Chemistry Chemical Physics",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6cp03132c",
+        "openalex": "https://openalex.org/W4389072645",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.425Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1039/d6dd00225k": {
+      "doi": "10.1039/d6dd00225k",
+      "normalized_doi": "10.1039/d6dd00225k",
+      "normalized_title": "democratizing reaction kinetics through machine vision and learning",
+      "title": "Democratizing reaction kinetics through machine vision and learning",
+      "abstract": "A 3D-printed, camera-based reactor reads pH-indicator color changes to measure second-order rate constants in parallel. The 363 amide-coupling rate constants, validated by 19 F NMR, train a two-stage model that predicts reactivity and rate constant.",
+      "authors": "Mitchell A. Baumer; Liliana C. Gallegos; Dylan M. Anstine; Andrew Kubaney; Jose Emilio Regio; Olexandr Isayev; Stefan Bernhard; Gabe Gomes",
+      "journal": "Digital Discovery",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1039/d6dd00225k",
+        "openalex": "https://openalex.org/W4416391947",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.427Z",
+      "first_run": "RUN:202612141843:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.eswa.2026.135374": {
+      "doi": "10.1016/j.eswa.2026.135374",
+      "normalized_doi": "10.1016/j.eswa.2026.135374",
+      "normalized_title": "accurate cell lineage reconstruction using a deep learning enhanced labeled ant colony multi bernoulli filter",
+      "title": "Accurate cell lineage reconstruction using a deep learning-enhanced labeled ant colony multi-Bernoulli filter",
+      "abstract": null,
+      "authors": "Mingli Lu; Yongpeng Wu; Jinliang Cong; Benlian Xu; Di Wu; Qifan Sun; Jian Shi",
+      "journal": "Expert Systems with Applications",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.eswa.2026.135374",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.686Z",
+      "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.asoc.2026.117083": {
+      "doi": "10.1016/j.asoc.2026.117083",
+      "normalized_doi": "10.1016/j.asoc.2026.117083",
+      "normalized_title": "ant colony optimization enhanced with dynamic window approach for risk aware path planning of mobile robots in complex building fire evacuation",
+      "title": "Ant colony optimization enhanced with dynamic window approach for risk-aware path planning of mobile robots in complex building fire evacuation",
+      "abstract": null,
+      "authors": "Shiji Wu; Xiangyu Zhao; Housheng Zhang; Yiran Zhang; Qian Yin",
+      "journal": "Applied Soft Computing",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.asoc.2026.117083",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.688Z",
+      "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.autrev.2026.104222": {
+      "doi": "10.1016/j.autrev.2026.104222",
+      "normalized_doi": "10.1016/j.autrev.2026.104222",
+      "normalized_title": "hantavirus infection and the boundaries of autoimmunity vascular immunopathology autoimmune like mimicry and post infectious phenomena",
+      "title": "Hantavirus infection and the boundaries of autoimmunity: Vascular immunopathology, autoimmune-like mimicry, and post-infectious phenomena",
+      "abstract": null,
+      "authors": "Francesco Caso; Luisa Costa; Luca Cantarini; Francesco Ursini; Marco Tasso; Mario Cascone; Roberto Giacomelli; Piero Ruscitti",
+      "journal": "Autoimmunity Reviews",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.autrev.2026.104222",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.691Z",
+      "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.funbio.2026.101906": {
+      "doi": "10.1016/j.funbio.2026.101906",
+      "normalized_doi": "10.1016/j.funbio.2026.101906",
+      "normalized_title": "disclosing the ecology of the fungus farming ant symbiont manidigitorum ascomycota hypocreaceae",
+      "title": "Disclosing the ecology of the fungus-farming ant symbiont, Manidigitorum (Ascomycota: Hypocreaceae)",
+      "abstract": null,
+      "authors": "Mateus Oliveira da Cruz; Quimi Vidaurre Montoya; Nicole Marie Gerardo; Jeffrey Sosa-Calvo; Gabriel Giorgio Pressuto Pennachioni; Raquel Lopes Queiroz; Bryn Dentinger; Andre Rodrigues",
+      "journal": "Fungal Biology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.funbio.2026.101906",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.694Z",
+      "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.specom.2026.103503": {
+      "doi": "10.1016/j.specom.2026.103503",
+      "normalized_doi": "10.1016/j.specom.2026.103503",
+      "normalized_title": "voice mimicry assessment using score level fusion of augmented speaker embeddings using siamese network framework",
+      "title": "Voice mimicry assessment using score level fusion of augmented speaker embeddings using Siamese Network framework",
+      "abstract": null,
+      "authors": "Bhasi K.C.; Rajeev Rajan",
+      "journal": "Speech Communication",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.specom.2026.103503",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-14T18:43:49.696Z",
+      "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
