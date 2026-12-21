@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T18:43:49.590Z",
+  "generated": "2026-12-21T10:12:52.661Z",
   "policy": "literature_candidate corpus — discovery layer only; screening_status new → screened; irrelevant records are EXCLUDED with a reason, never deleted (SOP Phase 10).",
   "candidates": {
     "10.1016/j.foodhyd.2026.113278": {
@@ -9853,6 +9853,10 @@
         {
           "method": "normalized_title",
           "confidence": 0.9
+        },
+        {
+          "method": "normalized_title",
+          "confidence": 0.9
         }
       ]
     },
@@ -9948,6 +9952,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.bioactmat.2026.12.002"
         }
       ]
     },
@@ -9978,6 +9987,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.molstruc.2026.148342"
         }
       ]
     },
@@ -10078,6 +10092,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1042/bcj20260590"
         }
       ]
     },
@@ -10108,6 +10127,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.5281/zenodo.25138132"
         }
       ]
     },
@@ -10138,6 +10162,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.46773/4tt4a129"
         }
       ]
     },
@@ -10168,6 +10197,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1039/d6cp03132c"
         }
       ]
     },
@@ -10198,6 +10232,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1039/d6dd00225k"
         }
       ]
     },
@@ -10228,6 +10267,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.eswa.2026.135374"
         }
       ]
     },
@@ -10258,6 +10302,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.asoc.2026.117083"
         }
       ]
     },
@@ -10288,6 +10337,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.autrev.2026.104222"
         }
       ]
     },
@@ -10318,6 +10372,11 @@
         {
           "method": "new",
           "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.funbio.2026.101906"
         }
       ]
     },
@@ -10341,6 +10400,191 @@
       "profile_version": "1.0.0",
       "discovered_at": "2026-12-14T18:43:49.696Z",
       "first_run": "RUN:202612141843:ANT_MIMICRY:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        },
+        {
+          "method": "doi_exact",
+          "confidence": 1,
+          "matched_doi": "10.1016/j.specom.2026.103503"
+        }
+      ]
+    },
+    "10.1016/j.bioadv.2026.215367": {
+      "doi": "10.1016/j.bioadv.2026.215367",
+      "normalized_doi": "10.1016/j.bioadv.2026.215367",
+      "normalized_title": "engineering of mechanically resilient ecm mimetic viscoelastic hydrogels based on oxidized sodium alginate gelatin architecture for osteochondral defect repair",
+      "title": "Engineering of mechanically-resilient ECM-mimetic viscoelastic hydrogels based on oxidized sodium alginate/gelatin architecture for osteochondral defect repair",
+      "abstract": null,
+      "authors": "Jianghan Li; Yueyue Liu; Fengcheng Chu; Zhe Xiao; Ziyan Liu; Kang Wu; Hao Xu; Huan Zhou; Huiling Liu; Lei Yang; Xiao Lin",
+      "journal": "Biomaterials Advances",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.bioadv.2026.215367",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:MIMICRY_GENERAL",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:51.436Z",
+      "first_run": "RUN:202612211012:MIMICRY_GENERAL:cr",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5281/zenodo.25145580": {
+      "doi": "10.5281/zenodo.25145580",
+      "normalized_doi": "10.5281/zenodo.25145580",
+      "normalized_title": "graphic design as a narrative system in nigerian experimental films form cultural memory and decolonial visual storytelling",
+      "title": "Graphic Design as a Narrative System in Nigerian Experimental Films: Form, Cultural Memory, and Decolonial Visual Storytelling",
+      "abstract": "This article examines graphic design as a narrative system in Nigerian experimental films. Typography, color, symbols, titles, collage, animation, graphic props, interfaces, spatial composition, and promotional identities do more than decorate the moving image. They organize narrative information, bring cultural memory into view, construct subjectivity, and challenge inherited conventions of cinematic realism. Although scholarship on Nigerian cinema has grown, graphic design is still commonly absorbed into discussions of mise-en-scène, cinematography, production design, or marketing rather than analyzed as an autonomous yet collaborative mode of storytelling. Using a qualitative, interpretive synthesis of mainly recent literature, the article integrates film-style analysis, social semiotics, multimodality, design theory, and decolonial aesthetics. The discussion focuses on the narrative functions of graphic design across pre-production, production, post-production, exhibition, and circulation, with particular attention to experimental practices involving nonlinear montage, handmade marks, indigenous scripts and motifs, digital compositing, archival materials, motion graphics, and screen interfaces. The article finds that graphic design performs six interconnected functions in Nigerian experimental film: narrative orientation, temporal and spatial construction, cultural encoding, psychological externalization, reflexive disruption, and transmedia identification. It also identifies tensions involving imported design templates, weak archival systems, limited designer-director collaboration, platform-driven visual standardization, and the risk of reducing indigenous forms to ornament. The article proposes the concept of narrative graphic ecology to describe the coordinated operation of graphic forms within and beyond a film. It concludes that culturally grounded graphic design can deepen experimentation, strengthen narrative intelligibility, and position Nigerian films more effectively within global visual culture without sacrificing local epistemologies",
+      "authors": "Francis Sokari Ibifuro",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5281/zenodo.25145580",
+        "openalex": "https://openalex.org/W7251060763",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:52.503Z",
+      "first_run": "RUN:202612211012:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5281/zenodo.25145473": {
+      "doi": "10.5281/zenodo.25145473",
+      "normalized_doi": "10.5281/zenodo.25145473",
+      "normalized_title": "designing performance contribution of fine and applied arts scholars to scenography set design and visual production",
+      "title": "Designing Performance: Contribution of Fine and Applied Arts Scholars to Scenography, Set Design and Visual Production",
+      "abstract": "The contribution of Fine and Applied Arts scholars in scenography, set design and visual production of theatre performance and comparable productions is explored in this article. It shows that the design of a theatre performance is much more than just the decoration of a stage, as it represents visual thinking where space, light, color, costumes, props, media, movement and sounds are brought together to convey meaning. A qualitative and interpretive approach is adopted, and a review of the literature in theatre, visual arts, design, performance studies, cultural policy and creative industry is employed. Six contributions that fine and applied arts scholars bring to scenography and visual production are outlined: visual research, spatial composition, materiality and practice, cultural translation, technology and professional training. The article highlights the contribution of artists with training in painting, sculpture, architecture, graphics, textile design, photography, ceramics, and digital media to performance production, but it notes that, because of theatre production systems, their contribution is often underrated. Lack of funds, poor production facilities, lack of institutional collaboration, poor documentation and inadequate digital infrastructure continue to restrict the development of scenographic practice. The article proposes a model in which the designer is treated as a co-author of performance rather than a technician who merely fulfils instructions. It concludes that stronger links between universities, theatres, museums, film industries, cultural centres and digital platforms can expand employment and improve storytelling. The article contributes a framework for integrating Fine and Applied Arts scholarship into contemporary scenography and visual production.",
+      "authors": "Francis Sokari Ibifuro",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5281/zenodo.25145473",
+        "openalex": "https://openalex.org/W7251079453",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:52.506Z",
+      "first_run": "RUN:202612211012:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5530/ijper.20273273": {
+      "doi": "10.5530/ijper.20273273",
+      "normalized_doi": "10.5530/ijper.20273273",
+      "normalized_title": "hptlc fingerprint profile and evaluation of in vivo antidiabetic activity of ethanolic extracts of bauhinia vahlii",
+      "title": "HPTLC Fingerprint Profile and Evaluation of in vivo Antidiabetic Activity of Ethanolic Extracts of Bauhinia vahlii",
+      "abstract": "Background: Herbal remedies are explored as complementary options for the safe and effective management of diabetes. Objectives: The purpose of this study is to establish an HPTLC fingerprint profile and evaluate the in vivo antidiabetic activity of ethanolic extracts of Bauhinia vahlii. Materials and Methods: Ethanolic extracts obtained from the leaves and stems of Bauhinia vahlii were standardized using High-Performance Thin-Layer Chromatography (HPTLC) to establish a distinct phytochemical profile with an optimized mobile phase. The extracts were subsequently evaluated for their antidiabetic activity at doses of 200 mg/kg and 400 mg/ kg in Streptozotocin (STZ)-induced diabetic albino rats. Results: High-Performance Thin-Layer Chromatography (HPTLC) fingerprinting identified 16 phytochemical compounds in the ethanolic leaves extract of Bauhinia vahlii and 15 compounds in the stem ethanolic extract at a wavelength of 400 nm. In the acute oral toxicity study, doses of 200 and 400 mg/kg body weight were found to be one-tenth and one-fifth of the LD50 (2000 mg/kg), respectively, confirming them as safe for pharmacological activity. Notably, the ethanolic leaves extract exhibited a significant antidiabetic effect (p<0.001), reducing blood glucose levels to 122.83±1.94 mg/dL at a dose of 400 mg/kg, an effect comparable to that of the standard drug glibenclamide (113.00±1.55 mg/ dL at 5 mg/kg) on day 21. Conclusion: The ethanolic extracts of Bauhinia vahlii leaves and stems were standardized using HPTLC fingerprint analysis with optimized mobile phases, and their antidiabetic potential was evaluated. This method serves as a standardization tool for the correct identification of this plant.",
+      "authors": "Divaker Shukla; Mhaveer Singh; Anil Kumar; Yesh Pratap Singh Rana",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5530/ijper.20273273",
+        "openalex": "https://openalex.org/W7252441542",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:52.509Z",
+      "first_run": "RUN:202612211012:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.5530/ijper.20273610": {
+      "doi": "10.5530/ijper.20273610",
+      "normalized_doi": "10.5530/ijper.20273610",
+      "normalized_title": "neuroprotective potential of chrysazin in alzheimer s disease an integrated in silico and in vivo approach targeting ntsp csp glm signaling in swiss albino mice",
+      "title": "Neuroprotective Potential of Chrysazin in Alzheimer’s Disease: An Integrated in silico and in vivo Approach Targeting NTSP/CSP/GLM Signaling in Swiss Albino Mice",
+      "abstract": "Aim/Background: Chrysazin, an anthraquinone derivative recognised for its antioxidant and anti-inflammatory properties, was examined for its potential neuroprotective effects against Alzheimer’s Disease (AD) through an integrative methodology that combines computational and experimental techniques. Materials and Methods: SwissTargetPrediction was used to find possible protein targets of chrysazin, which were subsequently compared to AD-related genes from the GeneCards database. Key targets such as Acetylcholinesterase (AChE), Brain-Derived Neurotrophic Factor (BDNF), and Presenilin-1 (PSEN1) were chosen according to protein-protein interaction networks and enrichment analysis of KEGG pathways. Molecular docking indicated a strong binding affinity of chrysazin to the chosen targets, and 100-nanosecond molecular dynamics simulations validated the stability of the docked complexes. In vivo effectiveness was assessed in a scopolamine-induced AD mouse model, where chrysazin (16.6, 25, and 50 mg/kg i.p.) was given before behavioural evaluation. Results: Behavioural performance was evaluated through the Novel Object Recognition (NOR) and Radial Arm Maze (RAM) tasks, demonstrating a dose-dependent enhancement in memory and learning. Biochemical analyses demonstrated reduced AChE and PSEN1 activity alongside increased BDNF expression. Histopathological examination of brain tissues supported these findings, showing a decline in neuronal degeneration in chrysazin-treated mice. Conclusion: The results indicate that chrysazin exerts multi-target neuroprotection by suppressing amyloid-related processes, regulating cholinergic neurotransmission, and enhancing neurotrophic support. These findings support further investigation of chrysazin as an emerging therapeutic compound for the management and treatment of AD.",
+      "authors": "Padmaja Santosh Kore; Sumit Kshirsagar; Deepti Dinesh Bandawane; Anuradha G. More; Vijay Chorghade; Praveen Chaudhari",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.5530/ijper.20273610",
+        "openalex": "https://openalex.org/W7252473001",
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "openalex",
+      "search_profile": "PROFILE:MIMICRY_GENERAL_OPENALEX",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:52.510Z",
+      "first_run": "RUN:202612211012:MIMICRY_GENERAL_OPENALEX:op",
+      "screening_status": "new",
+      "relevance_score": null,
+      "exclusion_reason": null,
+      "dedupe": [
+        {
+          "method": "new",
+          "confidence": 1
+        }
+      ]
+    },
+    "10.1016/j.jip.2026.108818": {
+      "doi": "10.1016/j.jip.2026.108818",
+      "normalized_doi": "10.1016/j.jip.2026.108818",
+      "normalized_title": "pectin citrus pulp encapsulates for leaf cutting ant control fungal compatibility preserved activity and the delivery bottleneck",
+      "title": "Pectin/citrus-pulp encapsulates for leaf-cutting ant control: Fungal compatibility, preserved activity and the delivery bottleneck",
+      "abstract": null,
+      "authors": "Gabriela Santos de Paula; Erick Sekiama Rocha; Lara Balsan Liceras; Mariana Altenhofen da Silva; Renato Nallin Montagnolli; Ricardo Toshio Fujihara",
+      "journal": "Journal of Invertebrate Pathology",
+      "year": 2027,
+      "ids": {
+        "crossref": "10.1016/j.jip.2026.108818",
+        "openalex": null,
+        "pmid": null,
+        "pmcid": null
+      },
+      "source": "crossref",
+      "search_profile": "PROFILE:ANT_MIMICRY",
+      "profile_version": "1.0.0",
+      "discovered_at": "2026-12-21T10:12:53.723Z",
+      "first_run": "RUN:202612211012:ANT_MIMICRY:cr",
       "screening_status": "new",
       "relevance_score": null,
       "exclusion_reason": null,
